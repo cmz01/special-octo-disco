@@ -1,0 +1,667 @@
+[15:51:51.223] [Start] 程序版本：Release 2.9.3 (355)
+[15:51:51.224] [Start] 识别码：6909-84E7-8AB1-FC45，已解锁反馈主题
+[15:51:51.224] [Start] 程序路径：C:\Users\25034\Desktop\Plain Craft Launcher 2.exe
+[15:51:51.224] [Start] 系统编码：gb2312 (936, GBK=True)
+[15:51:51.224] [Start] 管理员权限：False
+[15:51:51.240] [Start] 第一阶段加载用时：281 ms
+[15:51:52.500] [Loader] 加载器 Minecraft Folder List 状态改变：Loading
+[15:51:52.501] [Start] 第二阶段加载用时：1188 ms
+[15:51:52.513] [Loader] 加载器 Minecraft Folder List 状态改变：Finished
+[15:51:53.349] [System] 窗口已置顶，位置：(403.333333333333, 234.666666666667), 900 x 550
+[15:51:53.355] [Animation] 动画线程开始
+[15:51:53.355] [Start] 第三阶段加载用时：110 ms
+[15:51:53.357] [Start] 加载 DLL：Json
+[15:51:53.357] [System] 获取资源：Json
+[15:51:53.377] [Launch] Minecraft 文件夹：C:\Users\25034\Desktop\整合包1\.minecraft\
+[15:51:53.420] [Java] 缓存中有 3 个可用的 Java：
+[15:51:53.420] [Java]  - JRE 8 (8.0.51)：C:\Users\25034\AppData\Roaming\.minecraft\runtime\jre-legacy\bin\
+[15:51:53.420] [Java]  - JDK 21 (21.0.3)：C:\Users\25034\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\
+[15:51:53.420] [Java]  - JDK 11 (11.0.26)：D:\java\bin\
+[15:51:53.509] [Loader] 加载器 Loader Skin Ms 状态改变：Loading
+[15:51:53.515] [Net] 获取网络结果：https://sessionserver.mojang.com/session/minecraft/profile/d2b25222006e4e67b13a790e71785ce1，超时 10000ms
+[15:51:53.553] [Page] 实例化：清空自定义主页 UI，来源为空
+[15:51:53.554] [Minecraft] 启动按钮：Minecraft 版本：C:\Users\25034\Desktop\整合包1\.minecraft\versions\The world of slash blades\
+[15:51:53.558] [Loader] 加载器 登录 状态改变：Loading
+[15:51:53.560] [Launch] 登录加载已开始
+[15:51:53.560] [Loader] 加载器 Loader Login Ms 状态改变：Loading
+[15:51:53.562] [Launch] 登录方式：正版（WEED1_）
+[15:51:53.562] [Launch] 开始微软登录步骤 1/6（刷新登录）
+[15:51:53.566] [Net] 发起网络请求（POST，https://login.live.com/oauth20_token.srf），最大超时 30000
+[15:51:53.636] [Loader] 加载器 DlClientList Mojang 状态改变：Loading
+[15:51:53.637] [Loader] 加载器 PCL 服务 状态改变：Loading
+[15:51:53.638] [Server] 正在连接到 PCL 服务器
+[15:51:53.638] [Net] 获取网络结果：https://launchermeta.mojang.com/mc/game/version_manifest.json，超时 10000ms，要求 json
+[15:51:53.638] [System] 开始清理任务缓存文件夹
+[15:51:53.639] [System] 已清理任务缓存文件夹
+[15:51:53.644] [Net] 获取网络结果：https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg?sign=1747036314-23b5b0b4-0-7793d0fb4fa8460af4e17ec12dbbdbdf，超时 10000ms
+[15:51:53.704] [Server] 服务器公告：165|356|357|5，本地公告编号：163，需更新
+[15:51:53.728] [Loader] 加载器 源码获取 82# 状态改变：Loading
+[15:51:53.768] [Download] download.txt 85#：开始，起始点 0，https://pcl2-server-1253424809.file.myqcloud.com/minecraft/download.json?sign=1747036314-29991c29-0-fe1b66fdac17a481150f16ac53b04489
+[15:51:53.782] [Download] download.txt 85#：文件大小 3906（3.81 K）
+[15:51:53.790] [Download] download.txt：已完成，剩余文件 0
+[15:51:53.790] [Loader] 加载器 源码获取 82# 状态改变：Finished
+[15:51:53.805] [Net] 获取网络结果：https://pcl2-server-1253424809.file.myqcloud.com/notice.json?sign=1747036314-044d92ee-0-8cd27235ada37a8c5401e430c2dc1f46，超时 10000ms
+[15:51:53.819] [Net] 发起网络请求（POST，https://login.live.com/oauth20_token.srf），最大超时 30000
+[15:51:53.820] [Server] 重要等级 0，更新公告 True
+[15:51:53.820] [System] 更新已开始，静默：True
+[15:51:53.820] [Server] 重要等级 1，更新公告 True
+[15:51:53.820] [Loader] 加载器 PCL 服务 状态改变：Finished
+[15:51:53.824] [Loader] 加载器 启动器更新 状态改变：Loading
+[15:51:53.826] [Loader] 加载器 下载更新文件 状态改变：Loading
+[15:51:53.850] [Download] Update.zip 91#：开始，起始点 0，https://github.com/Hex-Dragon/PCL2/raw/main/%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88.zip
+[15:51:53.971] [Skin] UUID d2b25222006e4e67b13a790e71785ce1 对应的皮肤文件为 http://textures.minecraft.net/texture/4c05ab9e07b3505dc3ec11370c3bdce5570ad2fb2b562e9b9dd9cf271f81aa44
+[15:51:53.971] [Net] 直接下载文件：http://textures.minecraft.net/texture/4c05ab9e07b3505dc3ec11370c3bdce5570ad2fb2b562e9b9dd9cf271f81aa44
+[15:51:54.070] [System] DPI：144，系统版本：Microsoft Windows NT 10.0.26100.0，PCL 位置：C:\Users\25034\Desktop\Plain Craft Launcher 2.exe
+[15:51:54.090] [Minecraft] 皮肤下载成功：C:\Users\25034\AppData\Local\Temp\PCL\Cache\Skin\4968973238081746241.png
+[15:51:54.090] [Loader] 加载器 Loader Skin Ms 状态改变：Finished
+[15:51:54.110] [Skin] 载入头像成功：Loader Skin Ms
+[15:51:54.533] [Loader] 加载器 DlClientList Mojang 状态改变：Finished
+[15:51:54.856] [Launch] 开始微软登录步骤 2/6
+[15:51:54.857] [Net] 发起网络请求（POST，https://user.auth.xboxlive.com/user/authenticate），最大超时 30000
+[15:51:55.119] [Net] 发起网络请求（POST，https://user.auth.xboxlive.com/user/authenticate），最大超时 30000
+[15:51:55.636] [Launch] 开始微软登录步骤 3/6
+[15:51:55.637] [Net] 发起网络请求（POST，https://xsts.auth.xboxlive.com/xsts/authorize），最大超时 30000
+[15:51:55.901] [Net] 发起网络请求（POST，https://xsts.auth.xboxlive.com/xsts/authorize），最大超时 30000
+[15:51:56.413] [Net] 发起网络请求（POST，https://xsts.auth.xboxlive.com/xsts/authorize），最大超时 30000
+[15:51:57.175] [Launch] 开始微软登录步骤 4/6
+[15:51:57.178] [Net] 发起网络请求（POST，https://api.minecraftservices.com/authentication/login_with_xbox），最大超时 15000
+[15:51:59.905] [Download] Update.zip 91#：超时（6s）
+[15:51:59.924] [Download] Update.zip 92#：开始，起始点 0，https://pcl2-server-1253424809.file.myqcloud.com/update/Publi3.zip?sign=1747036314-334fe9f0-0-60cc555cebea28c29df2529dcd993806
+[15:51:59.945] [Download] Update.zip 92#：文件大小 2521639（2.4 M）
+[15:52:00.202] [Download] 速度下限已提升到 465 K
+[15:52:00.950] [Download] 速度下限已提升到 699 K
+[15:52:03.956] [Download] Update.zip：已完成，剩余文件 0
+[15:52:03.956] [Loader] 加载器 下载更新文件 状态改变：Finished
+[15:52:03.959] [Loader] 加载器 安装更新 状态改变：Loading
+[15:52:03.961] [System] 无需清理目标更新文件：C:\Users\25034\Desktop\PCL\Plain Craft Launcher 2.exe
+[15:52:04.000] [System] 更新文件解压完成
+[15:52:04.001] [Loader] 加载器 安装更新 状态改变：Finished
+[15:52:04.001] [Loader] 加载器 启动器更新 状态改变：Finished
+[15:52:12.221] NetRequestOnce 失败：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:52:12.730] [Net] 发起网络请求（POST，https://api.minecraftservices.com/authentication/login_with_xbox），最大超时 25000
+[15:52:33.780] NetRequestOnce 失败：网络请求失败（ConnectFailure，无法连接到远程服务器，https://api.minecraftservices.com/authentication/login_with_xbox）
+   错误类型：System.Net.WebException
+→ 无法连接到远程服务器
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+→ 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。 13.107.253.39:443
+   在 System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   在 System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   错误类型：System.Net.Sockets.SocketException
+[15:52:34.287] [Net] 发起网络请求（POST，https://api.minecraftservices.com/authentication/login_with_xbox），最大超时 4000
+[15:52:34.453] [Control] 按下按钮：版本选择
+[15:52:34.468] [Control] 切换主要页面：VersionSelect, 0
+[15:52:34.702] [Minecraft] 有效的 Minecraft 文件夹：官方启动器文件夹 > C:\Users\25034\AppData\Roaming\.minecraft\
+[15:52:34.704] [Minecraft] 有效的 Minecraft 文件夹：整合包1 > C:\Users\25034\Desktop\整合包1\.minecraft\
+[15:52:34.715] [Loader] 加载器 Minecraft Version List 状态改变：Loading
+[15:52:34.732] [Setup] 当前选择的 Minecraft 版本：The world of slash blades
+[15:52:34.732] [Minecraft] 选择该文件夹储存的 Minecraft 版本：C:\Users\25034\Desktop\整合包1\.minecraft\versions\The world of slash blades\
+[15:52:34.801] [Loader] 加载器 Minecraft Version List 状态改变：Finished
+[15:52:35.984] [Setup] 当前选择的 Minecraft 版本：行至单人宝可梦
+[15:52:35.985] [Control] 切换主要页面：Launch, -1
+[15:52:35.985] [Control] 按下单击列表项：行至单人宝可梦
+[15:52:36.121] [Minecraft] 启动按钮：Minecraft 版本：C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\
+[15:52:37.209] [Control] 按下按钮：启动游戏
+[15:52:37.212] [Loader] 加载器 Loader Launch 状态改变：Loading
+[15:52:37.239] [Launch] 预检测已通过
+[15:52:37.241] [Download] 开始后台检查资源文件索引
+[15:52:37.241] [Loader] 加载器 后台更新资源文件索引 状态改变：Loading
+[15:52:37.241] [Loader] 加载器 后台分析资源文件索引地址 状态改变：Loading
+[15:52:37.241] [Loader] 加载器 Minecraft 启动 状态改变：Loading
+[15:52:37.241] [Loader] 加载器 获取 Java 状态改变：Loading
+[15:52:37.242] [Download] 版本 行至单人宝可梦 对应的资源文件索引为 1.16
+[15:52:37.243] [Loader] 加载器 后台分析资源文件索引地址 状态改变：Finished
+[15:52:37.243] [Loader] 加载器 后台下载资源文件索引 状态改变：Loading
+[15:52:37.243] [Taskbar] Minecraft 启动 已加入任务列表
+[15:52:37.245] [Download] 1.16.json 242#：开始，起始点 0，https://bmclapi2.bangbang93.com/v1/packages/f3c4aa96e12951cd2781b3e1c0e8ab82bf719cf2/1.16.json
+[15:52:37.316] [Launch] Java 版本需求：最低 1.8.0.0，最高 999.999.999.999
+[15:52:37.322] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\
+[15:52:37.324] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\.minecraft\
+[15:52:37.330] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\
+[15:52:37.340] [System] 执行外部命令并等待返回结果：D:\java\bin\java.exe -version
+[15:52:37.473] [Java] 用户指定的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[15:52:37.473] [Java] 使用用户指定的 Java：D:\java\bin\
+[15:52:37.473] [Java] 排序后的 Java 优先顺序：
+[15:52:37.473] [Java]  - JDK 11 (11.0.26)：D:\java\bin\
+[15:52:37.473] [Java] 最终选定的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[15:52:37.473] [Launch] 选择的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[15:52:37.473] [Loader] 加载器 获取 Java 状态改变：Finished
+[15:52:37.996] [Download] 1.16.json 242#：文件大小 295227（288 K）
+[15:52:38.128] [Download] 1.16.json：已完成，剩余文件 0
+[15:52:38.128] [Loader] 加载器 后台下载资源文件索引 状态改变：Finished
+[15:52:38.128] [Loader] 加载器 后台复制资源文件索引 状态改变：Loading
+[15:52:38.129] [Launch] 后台更新资源文件索引成功：C:\Users\25034\AppData\Local\Temp\PCL\Cache\1.16.json
+[15:52:38.129] [Loader] 加载器 后台复制资源文件索引 状态改变：Finished
+[15:52:38.130] [Loader] 加载器 后台更新资源文件索引 状态改变：Finished
+[15:52:38.316] NetRequestOnce 失败：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:52:38.317] 加载线程 Loader Login Ms (15) 出错，已完成 55%：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   在 PCL.ModNet.NetRequestRetry(String Url, String Method, Object Data, String ContentType, Boolean DontRetryOnRefused, Dictionary`2 Headers)
+   在 PCL.ModLaunch.MsLoginStep4(String[] Tokens)
+   在 PCL.ModLaunch.McLoginMsStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:52:38.317] [Loader] 加载器 Loader Login Ms 状态改变：Failed
+[15:52:38.331] 加载线程 登录 (14) 出错，已完成 55%：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModLoader.LoaderBase.WaitForExit(Object Input, LoaderBase LoaderToSyncProgress, Boolean IsForceRestart)
+   在 PCL.ModLaunch.McLoginStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   在 PCL.ModNet.NetRequestRetry(String Url, String Method, Object Data, String ContentType, Boolean DontRetryOnRefused, Dictionary`2 Headers)
+   在 PCL.ModLaunch.MsLoginStep4(String[] Tokens)
+   在 PCL.ModLaunch.McLoginMsStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:52:38.331] [Loader] 加载器 登录 状态改变：Failed
+[15:52:38.331] [Loader] 加载器 Minecraft 启动 状态改变：Failed
+[15:52:38.332] [Loader] 加载器 补全文件 状态改变：Aborted
+[15:52:38.332] [Loader] 加载器 下载支持库文件（主加载器） 状态改变：Aborted
+[15:52:38.334] [Loader] 加载器 下载支持库文件 状态改变：Aborted
+[15:52:38.334] [Download] 下载支持库文件 已取消！
+[15:52:38.334] [Loader] 加载器 下载资源文件（主加载器） 状态改变：Aborted
+[15:52:38.334] [Loader] 加载器 下载资源文件索引 状态改变：Aborted
+[15:52:38.334] [Download] 下载资源文件索引 已取消！
+[15:52:38.334] [Loader] 加载器 下载资源文件 状态改变：Aborted
+[15:52:38.334] [Download] 下载资源文件 已取消！
+[15:52:38.380] [Taskbar] Minecraft 启动 已移出任务列表
+[15:52:38.519] [Launch] 错误：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+登录失败
+   在 PCL.ModLaunch.McLaunchStart(LoaderTask`2 Loader)
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModLoader.LoaderBase.WaitForExit(Object Input, LoaderBase LoaderToSyncProgress, Boolean IsForceRestart)
+   在 PCL.ModLaunch.McLoginStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   在 PCL.ModNet.NetRequestRetry(String Url, String Method, Object Data, String ContentType, Boolean DontRetryOnRefused, Dictionary`2 Headers)
+   在 PCL.ModLaunch.MsLoginStep4(String[] Tokens)
+   在 PCL.ModLaunch.McLoginMsStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:52:38.519] Minecraft 启动失败：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+登录失败
+   在 PCL.ModLaunch.McLaunchStart(LoaderTask`2 Loader)
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModLoader.LoaderBase.WaitForExit(Object Input, LoaderBase LoaderToSyncProgress, Boolean IsForceRestart)
+   在 PCL.ModLaunch.McLoginStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   在 PCL.ModNet.NetRequestRetry(String Url, String Method, Object Data, String ContentType, Boolean DontRetryOnRefused, Dictionary`2 Headers)
+   在 PCL.ModLaunch.MsLoginStep4(String[] Tokens)
+   在 PCL.ModLaunch.McLoginMsStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:52:38.522] 加载线程 Loader Launch (8) 出错，已完成 2%：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+登录失败
+   在 PCL.ModLaunch.McLaunchStart(LoaderTask`2 Loader)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModLoader.LoaderBase.WaitForExit(Object Input, LoaderBase LoaderToSyncProgress, Boolean IsForceRestart)
+   在 PCL.ModLaunch.McLoginStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   在 PCL.ModNet.NetRequestRetry(String Url, String Method, Object Data, String ContentType, Boolean DontRetryOnRefused, Dictionary`2 Headers)
+   在 PCL.ModLaunch.MsLoginStep4(String[] Tokens)
+   在 PCL.ModLaunch.McLoginMsStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:52:38.522] [Loader] 加载器 Loader Launch 状态改变：Failed
+[15:52:38.615] [Control] 普通弹窗：启动失败
+Minecraft 启动失败：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+登录失败
+   在 PCL.ModLaunch.McLaunchStart(LoaderTask`2 Loader)
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModLoader.LoaderBase.WaitForExit(Object Input, LoaderBase LoaderToSyncProgress, Boolean IsForceRestart)
+   在 PCL.ModLaunch.McLoginStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   在 PCL.ModNet.NetRequestRetry(String Url, String Method, Object Data, String ContentType, Boolean DontRetryOnRefused, Dictionary`2 Headers)
+   在 PCL.ModLaunch.MsLoginStep4(String[] Tokens)
+   在 PCL.ModLaunch.McLoginMsStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:52:42.330] [Control] 按下按钮：确定
+[15:52:44.520] [Control] 按下按钮：启动游戏
+[15:52:44.520] [Loader] 加载器 Loader Launch 状态改变：Loading
+[15:52:44.526] [Launch] 预检测已通过
+[15:52:44.526] [Download] 开始后台检查资源文件索引
+[15:52:44.526] [Loader] 加载器 后台更新资源文件索引 状态改变：Loading
+[15:52:44.526] [Loader] 加载器 后台分析资源文件索引地址 状态改变：Loading
+[15:52:44.527] [Download] 版本 行至单人宝可梦 对应的资源文件索引为 1.16
+[15:52:44.527] [Loader] 加载器 Minecraft 启动 状态改变：Loading
+[15:52:44.527] [Loader] 加载器 获取 Java 状态改变：Loading
+[15:52:44.527] [Download] 无需更新资源文件索引，取消
+[15:52:44.527] [Loader] 加载器 后台分析资源文件索引地址 状态改变：Aborted
+[15:52:44.527] [Loader] 加载器 后台更新资源文件索引 状态改变：Aborted
+[15:52:44.527] [Loader] 加载器 后台下载资源文件索引 状态改变：Aborted
+[15:52:44.527] [Download] 后台下载资源文件索引 已取消！
+[15:52:44.527] [Launch] Java 版本需求：最低 1.8.0.0，最高 999.999.999.999
+[15:52:44.527] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\
+[15:52:44.527] [Loader] 加载器 登录 状态改变：Loading
+[15:52:44.527] [Loader] 加载线程 后台分析资源文件索引地址 (40) 已中断但线程正常运行至结束，输出被弃用（最新线程：-1）
+[15:52:44.528] [Loader] 加载器 补全文件 状态改变：Loading
+[15:52:44.528] [Loader] 加载器 下载支持库文件（主加载器） 状态改变：Loading
+[15:52:44.528] [Loader] 加载器 分析缺失支持库文件 状态改变：Loading
+[15:52:44.528] [Launch] 登录加载已开始
+[15:52:44.528] [Loader] 加载器 Loader Login Ms 状态改变：Loading
+[15:52:44.528] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\.minecraft\
+[15:52:44.530] [Loader] 加载器 下载资源文件（主加载器） 状态改变：Loading
+[15:52:44.530] [Loader] 加载器 分析资源文件索引地址 状态改变：Loading
+[15:52:44.530] [Launch] 登录方式：正版（WEED1_）
+[15:52:44.530] [Launch] 开始微软登录步骤 1/6（刷新登录）
+[15:52:44.530] [Taskbar] Minecraft 启动 已加入任务列表
+[15:52:44.530] [Net] 发起网络请求（POST，https://login.live.com/oauth20_token.srf），最大超时 30000
+[15:52:44.531] [Download] 版本 行至单人宝可梦 对应的资源文件索引为 1.16
+[15:52:44.533] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\
+[15:52:44.541] [Loader] 加载器 分析资源文件索引地址 状态改变：Finished
+[15:52:44.541] [Loader] 加载器 下载资源文件索引 状态改变：Loading
+[15:52:44.541] [Loader] 加载器 下载资源文件索引 状态改变：Finished
+[15:52:44.541] [Loader] 加载器 分析缺失资源文件 状态改变：Loading
+[15:52:44.545] [System] 执行外部命令并等待返回结果：D:\java\bin\java.exe -version
+[15:52:44.576] [Minecraft] 获取支持库列表：行至单人宝可梦
+[15:52:44.584] [Minecraft] 发现重复的支持库：295 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.15.0\log4j-api-2.15.0.jar (2.15.0) 与 223 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.8.1\log4j-api-2.8.1.jar (2.8.1)，已忽略其中之一
+[15:52:44.584] [Minecraft] 发现重复的支持库：1.71 M | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.15.0\log4j-core-2.15.0.jar (2.15.0) 与 1.34 M | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.8.1\log4j-core-2.8.1.jar (2.8.1)，已忽略其中之一
+[15:52:44.584] [Minecraft] 发现重复的支持库：76.3 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar (5.0.4) 与 76.3 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.3\jopt-simple-5.0.3.jar (5.0.3)，已忽略其中之一
+[15:52:44.673] [Loader] 加载器 分析缺失资源文件 状态改变：Finished
+[15:52:44.673] [Loader] 加载器 下载资源文件 状态改变：Loading
+[15:52:44.673] [Loader] 加载器 下载资源文件 状态改变：Finished
+[15:52:44.673] [Loader] 加载器 下载资源文件（主加载器） 状态改变：Finished
+[15:52:44.681] [Java] 用户指定的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[15:52:44.681] [Java] 使用用户指定的 Java：D:\java\bin\
+[15:52:44.681] [Java] 排序后的 Java 优先顺序：
+[15:52:44.681] [Java]  - JDK 11 (11.0.26)：D:\java\bin\
+[15:52:44.681] [Java] 最终选定的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[15:52:44.682] [Launch] 选择的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[15:52:44.682] [Loader] 加载器 获取 Java 状态改变：Finished
+[15:52:44.720] [Loader] 加载器 分析缺失支持库文件 状态改变：Finished
+[15:52:44.720] [Loader] 加载器 下载支持库文件 状态改变：Loading
+[15:52:44.721] [Loader] 加载器 下载支持库文件 状态改变：Finished
+[15:52:44.721] [Loader] 加载器 下载支持库文件（主加载器） 状态改变：Finished
+[15:52:44.721] [Loader] 加载器 补全文件 状态改变：Finished
+[15:52:44.782] [Net] 发起网络请求（POST，https://login.live.com/oauth20_token.srf），最大超时 30000
+[15:52:45.295] [Launch] 开始微软登录步骤 2/6
+[15:52:45.295] [Net] 发起网络请求（POST，https://user.auth.xboxlive.com/user/authenticate），最大超时 30000
+[15:52:45.547] [Net] 发起网络请求（POST，https://user.auth.xboxlive.com/user/authenticate），最大超时 30000
+[15:52:46.059] [Launch] 开始微软登录步骤 3/6
+[15:52:46.059] [Net] 发起网络请求（POST，https://xsts.auth.xboxlive.com/xsts/authorize），最大超时 30000
+[15:52:46.324] [Net] 发起网络请求（POST，https://xsts.auth.xboxlive.com/xsts/authorize），最大超时 30000
+[15:52:46.838] [Launch] 开始微软登录步骤 4/6
+[15:52:46.838] [Net] 发起网络请求（POST，https://api.minecraftservices.com/authentication/login_with_xbox），最大超时 15000
+[15:53:01.863] NetRequestOnce 失败：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:53:02.373] [Net] 发起网络请求（POST，https://api.minecraftservices.com/authentication/login_with_xbox），最大超时 25000
+[15:53:23.414] NetRequestOnce 失败：网络请求失败（ConnectFailure，无法连接到远程服务器，https://api.minecraftservices.com/authentication/login_with_xbox）
+   错误类型：System.Net.WebException
+→ 无法连接到远程服务器
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+→ 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。 13.107.253.39:443
+   在 System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   在 System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   错误类型：System.Net.Sockets.SocketException
+[15:53:23.925] [Net] 发起网络请求（POST，https://api.minecraftservices.com/authentication/login_with_xbox），最大超时 4000
+[15:53:27.956] NetRequestOnce 失败：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:53:27.956] 加载线程 Loader Login Ms (44) 出错，已完成 55%：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   在 PCL.ModNet.NetRequestRetry(String Url, String Method, Object Data, String ContentType, Boolean DontRetryOnRefused, Dictionary`2 Headers)
+   在 PCL.ModLaunch.MsLoginStep4(String[] Tokens)
+   在 PCL.ModLaunch.McLoginMsStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:53:27.957] [Loader] 加载器 Loader Login Ms 状态改变：Failed
+[15:53:27.972] 加载线程 登录 (42) 出错，已完成 55%：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModLoader.LoaderBase.WaitForExit(Object Input, LoaderBase LoaderToSyncProgress, Boolean IsForceRestart)
+   在 PCL.ModLaunch.McLoginStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   在 PCL.ModNet.NetRequestRetry(String Url, String Method, Object Data, String ContentType, Boolean DontRetryOnRefused, Dictionary`2 Headers)
+   在 PCL.ModLaunch.MsLoginStep4(String[] Tokens)
+   在 PCL.ModLaunch.McLoginMsStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:53:27.972] [Loader] 加载器 登录 状态改变：Failed
+[15:53:27.972] [Loader] 加载器 Minecraft 启动 状态改变：Failed
+[15:53:27.991] [Taskbar] Minecraft 启动 已移出任务列表
+[15:53:28.020] [Launch] 错误：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+登录失败
+   在 PCL.ModLaunch.McLaunchStart(LoaderTask`2 Loader)
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModLoader.LoaderBase.WaitForExit(Object Input, LoaderBase LoaderToSyncProgress, Boolean IsForceRestart)
+   在 PCL.ModLaunch.McLoginStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   在 PCL.ModNet.NetRequestRetry(String Url, String Method, Object Data, String ContentType, Boolean DontRetryOnRefused, Dictionary`2 Headers)
+   在 PCL.ModLaunch.MsLoginStep4(String[] Tokens)
+   在 PCL.ModLaunch.McLoginMsStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:53:28.020] Minecraft 启动失败：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+登录失败
+   在 PCL.ModLaunch.McLaunchStart(LoaderTask`2 Loader)
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModLoader.LoaderBase.WaitForExit(Object Input, LoaderBase LoaderToSyncProgress, Boolean IsForceRestart)
+   在 PCL.ModLaunch.McLoginStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   在 PCL.ModNet.NetRequestRetry(String Url, String Method, Object Data, String ContentType, Boolean DontRetryOnRefused, Dictionary`2 Headers)
+   在 PCL.ModLaunch.MsLoginStep4(String[] Tokens)
+   在 PCL.ModLaunch.McLoginMsStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:53:28.022] 加载线程 Loader Launch (33) 出错，已完成 2%：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+登录失败
+   在 PCL.ModLaunch.McLaunchStart(LoaderTask`2 Loader)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModLoader.LoaderBase.WaitForExit(Object Input, LoaderBase LoaderToSyncProgress, Boolean IsForceRestart)
+   在 PCL.ModLaunch.McLoginStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   在 PCL.ModNet.NetRequestRetry(String Url, String Method, Object Data, String ContentType, Boolean DontRetryOnRefused, Dictionary`2 Headers)
+   在 PCL.ModLaunch.MsLoginStep4(String[] Tokens)
+   在 PCL.ModLaunch.McLoginMsStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   在 System.Net.HttpWebRequest.GetRequestStream()
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:53:28.022] [Loader] 加载器 Loader Launch 状态改变：Failed
+[15:53:28.061] [Control] 普通弹窗：启动失败
+Minecraft 启动失败：你的网络环境不佳，导致难以连接到服务器。请检查网络，多重试几次，或尝试使用 VPN。
+
+————————————
+详细错误信息：
+登录失败
+   在 PCL.ModLaunch.McLaunchStart(LoaderTask`2 Loader)
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModLoader.LoaderBase.WaitForExit(Object Input, LoaderBase LoaderToSyncProgress, Boolean IsForceRestart)
+   在 PCL.ModLaunch.McLoginStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+→ 连接服务器超时，请检查你的网络环境是否良好（操作超时，https://api.minecraftservices.com/authentication/login_with_xbox）
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   在 PCL.ModNet.NetRequestRetry(String Url, String Method, Object Data, String ContentType, Boolean DontRetryOnRefused, Dictionary`2 Headers)
+   在 PCL.ModLaunch.MsLoginStep4(String[] Tokens)
+   在 PCL.ModLaunch.McLoginMsStart(LoaderTask`2 Data)
+   在 PCL.ModLoader.LoaderTask`2._Closure$__13-0._Lambda$__0()
+   错误类型：System.Net.WebException
+→ 操作超时
+   在 PCL.ModNet.NetRequestOnce(String Url, String Method, Object Data, String ContentType, Int32 Timeout, Dictionary`2 Headers, Boolean MakeLog, Boolean UseBrowserUserAgent)
+   错误类型：System.Net.WebException
+[15:53:37.415] [Control] 按下按钮：确定
+[15:53:38.773] [Control] 按下单选按钮：离线
+[15:53:38.976] [Loader] 加载器 Loader Skin Legacy 状态改变：Loading
+[15:53:38.979] [Loader] 加载器 Loader Skin Legacy 状态改变：Finished
+[15:53:39.010] [Skin] 载入头像成功：Loader Skin Legacy
+[15:53:40.851] [Control] 按下按钮：启动游戏
+[15:53:40.851] [Loader] 加载器 Loader Launch 状态改变：Loading
+[15:53:40.859] [Launch] 预检测已通过
+[15:53:40.859] [Download] 开始后台检查资源文件索引
+[15:53:40.859] [Loader] 加载器 后台更新资源文件索引 状态改变：Loading
+[15:53:40.859] [Loader] 加载器 后台分析资源文件索引地址 状态改变：Loading
+[15:53:40.860] [Download] 版本 行至单人宝可梦 对应的资源文件索引为 1.16
+[15:53:40.860] [Loader] 加载器 Minecraft 启动 状态改变：Loading
+[15:53:40.860] [Loader] 加载器 获取 Java 状态改变：Loading
+[15:53:40.860] [Download] 无需更新资源文件索引，取消
+[15:53:40.860] [Loader] 加载器 后台分析资源文件索引地址 状态改变：Aborted
+[15:53:40.860] [Loader] 加载器 后台更新资源文件索引 状态改变：Aborted
+[15:53:40.860] [Loader] 加载器 后台下载资源文件索引 状态改变：Aborted
+[15:53:40.860] [Download] 后台下载资源文件索引 已取消！
+[15:53:40.860] [Loader] 加载线程 后台分析资源文件索引地址 (25) 已中断但线程正常运行至结束，输出被弃用（最新线程：-1）
+[15:53:40.860] [Launch] Java 版本需求：最低 1.8.0.0，最高 999.999.999.999
+[15:53:40.860] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\
+[15:53:40.860] [Loader] 加载器 登录 状态改变：Loading
+[15:53:40.861] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\.minecraft\
+[15:53:40.861] [Loader] 加载器 补全文件 状态改变：Loading
+[15:53:40.861] [Loader] 加载器 下载支持库文件（主加载器） 状态改变：Loading
+[15:53:40.861] [Loader] 加载器 分析缺失支持库文件 状态改变：Loading
+[15:53:40.861] [Launch] 登录加载已开始
+[15:53:40.861] [Loader] 加载器 Loader Login Legacy 状态改变：Loading
+[15:53:40.861] [Loader] 加载器 下载资源文件（主加载器） 状态改变：Loading
+[15:53:40.861] [Loader] 加载器 分析资源文件索引地址 状态改变：Loading
+[15:53:40.861] [Launch] 登录方式：离线（QWQ）
+[15:53:40.862] [Taskbar] Minecraft 启动 已加入任务列表
+[15:53:40.862] [Download] 版本 行至单人宝可梦 对应的资源文件索引为 1.16
+[15:53:40.863] [Loader] 加载器 Loader Login Legacy 状态改变：Finished
+[15:53:40.864] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\
+[15:53:40.866] [Loader] 加载器 分析资源文件索引地址 状态改变：Finished
+[15:53:40.866] [Loader] 加载器 下载资源文件索引 状态改变：Loading
+[15:53:40.866] [Loader] 加载器 下载资源文件索引 状态改变：Finished
+[15:53:40.866] [Loader] 加载器 分析缺失资源文件 状态改变：Loading
+[15:53:40.873] [System] 执行外部命令并等待返回结果：D:\java\bin\java.exe -version
+[15:53:40.879] [Launch] 登录加载已结束
+[15:53:40.879] [Loader] 加载器 登录 状态改变：Finished
+[15:53:40.895] [Minecraft] 获取支持库列表：行至单人宝可梦
+[15:53:40.895] [Minecraft] 发现重复的支持库：295 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.15.0\log4j-api-2.15.0.jar (2.15.0) 与 223 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.8.1\log4j-api-2.8.1.jar (2.8.1)，已忽略其中之一
+[15:53:40.895] [Minecraft] 发现重复的支持库：1.71 M | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.15.0\log4j-core-2.15.0.jar (2.15.0) 与 1.34 M | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.8.1\log4j-core-2.8.1.jar (2.8.1)，已忽略其中之一
+[15:53:40.895] [Minecraft] 发现重复的支持库：76.3 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar (5.0.4) 与 76.3 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.3\jopt-simple-5.0.3.jar (5.0.3)，已忽略其中之一
+[15:53:40.937] [Loader] 加载器 分析缺失资源文件 状态改变：Finished
+[15:53:40.938] [Loader] 加载器 下载资源文件 状态改变：Loading
+[15:53:40.938] [Loader] 加载器 下载资源文件 状态改变：Finished
+[15:53:40.938] [Loader] 加载器 下载资源文件（主加载器） 状态改变：Finished
+[15:53:40.996] [Java] 用户指定的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[15:53:40.996] [Java] 使用用户指定的 Java：D:\java\bin\
+[15:53:40.996] [Java] 排序后的 Java 优先顺序：
+[15:53:40.996] [Java]  - JDK 11 (11.0.26)：D:\java\bin\
+[15:53:40.996] [Java] 最终选定的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[15:53:40.996] [Launch] 选择的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[15:53:40.996] [Loader] 加载器 获取 Java 状态改变：Finished
+[15:53:41.006] [Loader] 加载器 分析缺失支持库文件 状态改变：Finished
+[15:53:41.006] [Loader] 加载器 下载支持库文件 状态改变：Loading
+[15:53:41.006] [Loader] 加载器 下载支持库文件 状态改变：Finished
+[15:53:41.006] [Loader] 加载器 下载支持库文件（主加载器） 状态改变：Finished
+[15:53:41.006] [Loader] 加载器 补全文件 状态改变：Finished
+[15:53:41.006] [Loader] 加载器 获取启动参数 状态改变：Loading
+[15:53:41.008] [Launch] 开始获取 Minecraft 启动参数
+[15:53:41.008] [Launch] 获取新版 JVM 参数
+[15:53:41.012] [Launch] 当前剩余内存：7.7G
+[15:53:41.017] [Java] 选定的 Java Wrapper 路径：C:\Users\25034\Desktop\PCL\JavaWrapper.jar
+[15:53:41.017] [System] 获取资源：JavaWrapper
+[15:53:41.018] [Launch] 新版 JVM 参数获取成功：
+[15:53:41.018] [Launch] -XX:+UseG1GC -XX:-UseAdaptiveSizePolicy -XX:-OmitStackTraceInFastThrow -Djdk.lang.Process.allowAmbiguousCommands=true -Dfml.ignoreInvalidMinecraftCertificates=True -Dfml.ignorePatchDiscrepancies=True -Dlog4j2.formatMsgNoLookups=true -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Dos.name=Windows 10 -Dos.version=10.0 -Djava.library.path=${natives_directory} -Dminecraft.launcher.brand=${launcher_name} -Dminecraft.launcher.version=${launcher_version} -cp ${classpath} -XX:+IgnoreUnrecognizedVMOptions --add-exports=java.base/sun.security.util=ALL-UNNAMED --add-exports=jdk.naming.dns/com.sun.jndi.dns=java.naming --add-opens=java.base/java.util.jar=ALL-UNNAMED -Xmn783m -Xmx5222m --add-exports cpw.mods.bootstraplauncher/cpw.mods.bootstraplauncher=ALL-UNNAMED -Doolloo.jlw.tmpdir="C:\Users\25034\Desktop\PCL" -jar "C:\Users\25034\Desktop\PCL\JavaWrapper.jar" cpw.mods.modlauncher.Launcher
+[15:53:41.018] [Launch] 获取新版 Game 参数
+[15:53:41.021] [Launch] 新版 Game 参数获取成功
+[15:53:41.023] [Minecraft] 获取支持库列表：行至单人宝可梦
+[15:53:41.023] [Minecraft] 发现重复的支持库：295 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.15.0\log4j-api-2.15.0.jar (2.15.0) 与 223 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.8.1\log4j-api-2.8.1.jar (2.8.1)，已忽略其中之一
+[15:53:41.023] [Minecraft] 发现重复的支持库：1.71 M | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.15.0\log4j-core-2.15.0.jar (2.15.0) 与 1.34 M | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.8.1\log4j-core-2.8.1.jar (2.8.1)，已忽略其中之一
+[15:53:41.023] [Minecraft] 发现重复的支持库：76.3 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar (5.0.4) 与 76.3 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.3\jopt-simple-5.0.3.jar (5.0.3)，已忽略其中之一
+[15:53:41.026] [Launch] Minecraft 启动参数：
+[15:53:41.027] [Launch] -XX:+UseG1GC -XX:-UseAdaptiveSizePolicy -XX:-OmitStackTraceInFastThrow -Djdk.lang.Process.allowAmbiguousCommands=true -Dfml.ignoreInvalidMinecraftCertificates=True -Dfml.ignorePatchDiscrepancies=True -Dlog4j2.formatMsgNoLookups=true -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Dos.name="Windows 10" -Dos.version=10.0 -Djava.library.path="C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\行至单人宝可梦-natives" -Dminecraft.launcher.brand=PCL -Dminecraft.launcher.version=355 -cp "C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\patchy\1.3.9\patchy-1.3.9.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\oshi-project\oshi-core\1.1\oshi-core-1.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\java\dev\jna\jna\4.4.0\jna-4.4.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\java\dev\jna\platform\3.4.0\platform-3.4.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\ibm\icu\icu4j\66.1\icu4j-66.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\javabridge\1.0.22\javabridge-1.0.22.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\io\netty\netty-all\4.1.25.Final\netty-all-4.1.25.Final.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\google\guava\guava\21.0\guava-21.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\commons\commons-lang3\3.5\commons-lang3-3.5.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\commons-io\commons-io\2.5\commons-io-2.5.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\commons-codec\commons-codec\1.10\commons-codec-1.10.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\java\jinput\jinput\2.0.5\jinput-2.0.5.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\java\jutils\jutils\1.0.0\jutils-1.0.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\brigadier\1.0.17\brigadier-1.0.17.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\datafixerupper\4.0.26\datafixerupper-4.0.26.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\google\code\gson\gson\2.8.0\gson-2.8.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\authlib\2.1.28\authlib-2.1.28.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\commons\commons-compress\1.8.1\commons-compress-1.8.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\httpcomponents\httpclient\4.3.3\httpclient-4.3.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\commons-logging\commons-logging\1.1.3\commons-logging-1.1.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\httpcomponents\httpcore\4.3.2\httpcore-4.3.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\it\unimi\dsi\fastutil\8.2.1\fastutil-8.2.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.15.0\log4j-api-2.15.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.15.0\log4j-core-2.15.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl\3.2.2\lwjgl-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.2.2\lwjgl-jemalloc-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.2.2\lwjgl-openal-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.2.2\lwjgl-opengl-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.2.2\lwjgl-glfw-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.2.2\lwjgl-stb-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.2.2\lwjgl-tinyfd-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\text2speech\1.11.3\text2speech-1.11.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\forge\1.16.5-36.2.34\forge-1.16.5-36.2.34.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm\9.1\asm-9.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm-util\9.1\asm-util-9.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\cpw\mods\modlauncher\8.1.3\modlauncher-8.1.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\cpw\mods\grossjava9hacks\1.3.3\grossjava9hacks-1.3.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\accesstransformers\3.0.1\accesstransformers-3.0.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\antlr\antlr4-runtime\4.9.1\antlr4-runtime-4.9.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\eventbus\4.0.0\eventbus-4.0.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\forgespi\3.2.0\forgespi-3.2.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\coremods\4.0.6\coremods-4.0.6.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\unsafe\0.2.0\unsafe-0.2.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\electronwill\night-config\core\3.6.3\core-3.6.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\electronwill\night-config\toml\3.6.3\toml-3.6.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\jline\jline\3.12.1\jline-3.12.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\maven\maven-artifact\3.6.3\maven-artifact-3.6.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\jodah\typetools\0.8.3\typetools-0.8.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-slf4j18-impl\2.15.0\log4j-slf4j18-impl-2.15.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecrell\terminalconsoleappender\1.2.0\terminalconsoleappender-1.2.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\spongepowered\mixin\0.8.4\mixin-0.8.4.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\nashorn-core-compat\15.1.1.1\nashorn-core-compat-15.1.1.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\行至单人宝可梦.jar" -XX:+IgnoreUnrecognizedVMOptions --add-exports=java.base/sun.security.util=ALL-UNNAMED --add-exports=jdk.naming.dns/com.sun.jndi.dns=java.naming --add-opens=java.base/java.util.jar=ALL-UNNAMED -Xmn783m -Xmx5222m --add-exports cpw.mods.bootstraplauncher/cpw.mods.bootstraplauncher=ALL-UNNAMED -Doolloo.jlw.tmpdir="C:\Users\25034\Desktop\PCL" -jar "C:\Users\25034\Desktop\PCL\JavaWrapper.jar" cpw.mods.modlauncher.Launcher --username QWQ --version 行至单人宝可梦 --gameDir "C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦" --assetsDir "C:\Users\25034\Desktop\整合包1\.minecraft\assets" --assetIndex 1.16 --uuid 00000**********************16C3D --accessToken 00000**********************16C3D --userType msa --versionType PCL --width 873 --height 494 --launchTarget fmlclient --fml.forgeVersion 36.2.34 --fml.mcVersion 1.16.5 --fml.forgeGroup net.minecraftforge --fml.mcpVersion 20210115.111550 -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 
+[15:53:41.027] [Loader] 加载器 获取启动参数 状态改变：Finished
+[15:53:41.028] [Loader] 加载器 解压文件 状态改变：Loading
+[15:53:41.029] [Launch] 正在解压 Natives 文件
+[15:53:41.031] [Loader] 加载器 解压文件 状态改变：Finished
+[15:53:41.049] [Loader] 加载器 预启动处理 状态改变：Loading
+[15:53:41.054] [System] 无需调整显卡设置：D:\java\bin\javaw.exe
+[15:53:41.054] [System] 无需调整显卡设置：C:\Users\25034\Desktop\Plain Craft Launcher 2.exe
+[15:53:41.056] [Launch] 需要的语言为 zh_cn，当前语言为 zh_cn，无需修改
+[15:53:41.056] [Loader] 加载器 预启动处理 状态改变：Finished
+[15:53:41.076] [Loader] 加载器 执行自定义命令 状态改变：Loading
+[15:53:41.079] [Loader] 加载器 执行自定义命令 状态改变：Finished
+[15:53:41.099] [Loader] 加载器 启动进程 状态改变：Loading
+[15:53:41.129] [Launch] 已启动游戏进程：D:\java\bin\javaw.exe
+[15:53:41.129] [Loader] 加载器 启动进程 状态改变：Finished
+[15:53:41.129] [Loader] 加载器 等待游戏窗口出现 状态改变：Loading
+[15:53:41.131] [Launch] 
+[15:53:41.131] [Launch] ~ 基础参数 ~
+[15:53:41.131] [Launch] PCL 版本：Release 2.9.3 (355)
+[15:53:41.131] [Launch] 游戏版本：1.16.5, Forge 36.2.34（识别为 1.16.5）
+[15:53:41.131] [Launch] 资源版本：1.16
+[15:53:41.131] [Launch] 版本继承：无
+[15:53:41.132] [Launch] 分配的内存：5.1 GB（5222 MB）
+[15:53:41.132] [Launch] MC 文件夹：C:\Users\25034\Desktop\整合包1\.minecraft\
+[15:53:41.132] [Launch] 版本文件夹：C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\
+[15:53:41.132] [Launch] 版本隔离：True
+[15:53:41.132] [Launch] HMCL 格式：False
+[15:53:41.132] [Launch] Java 信息：JDK 11 (11.0.26)：D:\java\bin\
+[15:53:41.132] [Launch] 环境变量：未设置
+[15:53:41.132] [Launch] Natives 文件夹：C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\行至单人宝可梦-natives
+[15:53:41.132] [Launch] 
+[15:53:41.132] [Launch] ~ 登录参数 ~
+[15:53:41.132] [Launch] 玩家用户名：QWQ
+[15:53:41.132] [Launch] AccessToken：0000000000003003998F501BCC516C3D
+[15:53:41.132] [Launch] ClientToken：0000000000003003998F501BCC516C3D
+[15:53:41.132] [Launch] UUID：0000000000003003998F501BCC516C3D
+[15:53:41.132] [Launch] 登录方式：Legacy
+[15:53:41.132] [Launch] 
+[15:53:41.134] [Launch] [6500] 开始 Minecraft 日志监控
+[15:53:41.135] [Launch] [全局] 出现运行中的 Minecraft
+[15:53:41.381] [Launch] [6500] 日志 1/5：已出现日志输出
+[15:53:42.567] [Launch] [6500] FML 窗口已加载：FML early loading progress（197558）
+[15:53:43.279] [Launch] [6500] Minecraft 加载已完成
+[15:53:43.351] [Loader] 加载器 等待游戏窗口出现 状态改变：Finished
+[15:53:43.351] [Loader] 加载器 结束处理 状态改变：Loading
+[15:53:43.353] [Launch] 开始启动结束处理
+[15:53:43.353] [Launch] 启动器可见性：5
+[15:53:43.353] [Loader] 加载器 结束处理 状态改变：Finished
+[15:53:43.381] [Loader] 加载器 Minecraft 启动 状态改变：Finished
+[15:53:43.400] [Taskbar] Minecraft 启动 已移出任务列表
+[15:53:43.542] [Loader] 加载器 Loader Launch 状态改变：Finished
+[15:53:43.589] [UI] 弹出提示：行至单人宝可梦 启动成功！
+[15:54:09.131] [Launch] [6500] 日志 2/5：游戏用户已设置
+[15:54:09.369] [Launch] [6500] Minecraft 窗口已加载：Minecraft* 1.16.5（197558）
+[15:54:09.369] [Launch] [6500] 日志 3/5：LWJGL 版本已确认
+[15:54:21.849] [Launch] [6500] 日志 4/5：OpenAL 已加载
+[15:54:21.849] [Launch] [6500] 日志 5/5：材质已加载
+[16:37:43.307] [Animation] 两个动画帧间隔 860 ms
+[16:39:05.804] [Animation] 两个动画帧间隔 359 ms
+[16:42:12.452] [Launch] [6500] Minecraft 已退出，返回值：0
+[16:42:12.452] [Launch] [全局] 已无运行中的 Minecraft
+[16:42:12.664] [Launch] [6500] Minecraft 日志监控已退出
+[16:42:15.411] [Control] 按下图标按钮：BtnTitleClose
+[16:42:15.428] [System] 收到关闭指令
+[16:42:15.646] [System] 更新程序启动，参数：--update 2600 "Plain Craft Launcher 2.exe" "Plain Craft Launcher 2.exe" False
+[16:42:15.788] [System] 程序已退出，返回值：Success

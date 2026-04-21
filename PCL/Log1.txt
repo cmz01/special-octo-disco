@@ -1,0 +1,413 @@
+[21:52:24.870] [Start] 程序版本：Release 2.10.0 (357)
+[21:52:24.871] [Start] 识别码：6909-84E7-8AB1-FC45，已解锁反馈主题
+[21:52:24.871] [Start] 程序路径：C:\Users\25034\Desktop\Plain Craft Launcher 2.exe
+[21:52:24.871] [Start] 系统编码：gb2312 (936, GBK=True)
+[21:52:24.871] [Start] 管理员权限：False
+[21:52:24.887] [Start] 第一阶段加载用时：266 ms
+[21:52:27.698] [Loader] 加载器 Minecraft Folder List 状态改变：Loading
+[21:52:27.698] [Start] 第二阶段加载用时：2735 ms
+[21:52:27.712] [Loader] 加载器 Minecraft Folder List 状态改变：Finished
+[21:52:28.563] [System] 窗口已置顶，位置：(403.333333333333, 234.666666666667), 900 x 550
+[21:52:28.568] [Animation] 动画线程开始
+[21:52:28.569] [Start] 第三阶段加载用时：125 ms
+[21:52:28.570] [Start] 加载 DLL：Json
+[21:52:28.570] [System] 获取资源：Json
+[21:52:28.590] [Launch] Minecraft 文件夹：C:\Users\25034\Desktop\整合包1\.minecraft\
+[21:52:28.648] [Java] 缓存中有 3 个可用的 Java：
+[21:52:28.648] [Java]  - JRE 8 (8.0.51)：C:\Users\25034\AppData\Roaming\.minecraft\runtime\jre-legacy\bin\
+[21:52:28.648] [Java]  - JDK 21 (21.0.3)：C:\Users\25034\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\
+[21:52:28.648] [Java]  - JDK 11 (11.0.26)：D:\java\bin\
+[21:52:28.728] [Loader] 加载器 Loader Skin Ms 状态改变：Loading
+[21:52:28.736] [Net] 获取网络结果：https://sessionserver.mojang.com/session/minecraft/profile/d2b25222006e4e67b13a790e71785ce1，超时 10000ms
+[21:52:28.762] [Loader] 加载器 DlClientList Mojang 状态改变：Loading
+[21:52:28.763] [Loader] 加载器 PCL 服务 状态改变：Loading
+[21:52:28.764] [Server] 正在连接到 PCL 服务器
+[21:52:28.764] [System] 开始清理任务缓存文件夹
+[21:52:28.765] [Net] 获取网络结果：https://launchermeta.mojang.com/mc/game/version_manifest.json，超时 10000ms，要求 json
+[21:52:28.765] [System] 已清理任务缓存文件夹
+[21:52:28.770] [Net] 获取网络结果：https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg?sign=1748699549-423c1584-0-d128381ecb1266f9d3f6331d304c4460，超时 10000ms
+[21:52:28.780] [Page] 实例化：清空主页 UI，来源为空
+[21:52:28.781] [Minecraft] 启动按钮：Minecraft 版本：C:\Users\25034\Desktop\整合包1\.minecraft\versions\DeceasedCraft - Modern Zombie Apocalypse\
+[21:52:28.785] [Loader] 加载器 登录 状态改变：Loading
+[21:52:28.788] [Launch] 登录加载已开始
+[21:52:28.788] [Loader] 加载器 Loader Login Ms 状态改变：Loading
+[21:52:28.791] [Launch] 登录方式：正版（WEED1_）
+[21:52:28.791] [Launch] 开始微软登录步骤 1/6（刷新登录）
+[21:52:28.795] [Net] 发起网络请求（POST，https://login.live.com/oauth20_token.srf），最大超时 30000
+[21:52:28.795] [Animation] 两个动画帧间隔 204 ms
+[21:52:28.826] [Server] 服务器公告：166|358|357|5，本地公告编号：165，需更新
+[21:52:28.859] [Loader] 加载器 源码获取 82# 状态改变：Loading
+[21:52:28.912] [Download] download.txt 85#：开始，起始点 0，https://pcl2-server-1253424809.file.myqcloud.com/minecraft/download.json?sign=1748699549-05b58b42-0-7aa346dfb0cf4d1d917a650b7f2ff0c3
+[21:52:28.919] [Download] download.txt 85#：文件大小 3906（3.81 K）
+[21:52:28.926] [Download] download.txt：已完成，剩余文件 0
+[21:52:28.926] [Loader] 加载器 源码获取 82# 状态改变：Finished
+[21:52:28.931] [Net] 获取网络结果：https://pcl2-server-1253424809.file.myqcloud.com/notice.json?sign=1748699549-06f82b29-0-271ba4a41dcf7d6c56e54bdbc68a3329，超时 10000ms
+[21:52:28.941] [Loader] 加载器 PCL 服务 状态改变：Finished
+[21:52:29.057] [Net] 发起网络请求（POST，https://login.live.com/oauth20_token.srf），最大超时 30000
+[21:52:29.192] [Skin] UUID d2b25222006e4e67b13a790e71785ce1 对应的皮肤文件为 http://textures.minecraft.net/texture/4c05ab9e07b3505dc3ec11370c3bdce5570ad2fb2b562e9b9dd9cf271f81aa44
+[21:52:29.192] [Net] 直接下载文件：http://textures.minecraft.net/texture/4c05ab9e07b3505dc3ec11370c3bdce5570ad2fb2b562e9b9dd9cf271f81aa44
+[21:52:29.292] [System] DPI：144，系统版本：Microsoft Windows NT 10.0.26100.0，PCL 位置：C:\Users\25034\Desktop\Plain Craft Launcher 2.exe
+[21:52:29.316] [Minecraft] 皮肤下载成功：C:\Users\25034\AppData\Local\Temp\PCL\Cache\Skin\4968973238081746241.png
+[21:52:29.316] [Loader] 加载器 Loader Skin Ms 状态改变：Finished
+[21:52:29.333] [Skin] 载入头像成功：Loader Skin Ms
+[21:52:29.817] [Launch] 开始微软登录步骤 2/6
+[21:52:29.818] [Net] 发起网络请求（POST，https://user.auth.xboxlive.com/user/authenticate），最大超时 30000
+[21:52:30.083] [Net] 发起网络请求（POST，https://user.auth.xboxlive.com/user/authenticate），最大超时 30000
+[21:52:30.575] [Download] Mojang 官方源加载耗时：1812ms，可优先使用官方源
+[21:52:30.577] [Loader] 加载器 DlClientList Mojang 状态改变：Finished
+[21:52:30.598] [Net] 发起网络请求（POST，https://user.auth.xboxlive.com/user/authenticate），最大超时 30000
+[21:52:31.352] [Launch] 开始微软登录步骤 3/6
+[21:52:31.352] [Net] 发起网络请求（POST，https://xsts.auth.xboxlive.com/xsts/authorize），最大超时 30000
+[21:52:31.613] [Net] 发起网络请求（POST，https://xsts.auth.xboxlive.com/xsts/authorize），最大超时 30000
+[21:52:32.130] [Net] 发起网络请求（POST，https://xsts.auth.xboxlive.com/xsts/authorize），最大超时 30000
+[21:52:32.894] [Launch] 开始微软登录步骤 4/6
+[21:52:32.901] [Net] 发起网络请求（POST，https://api.minecraftservices.com/authentication/login_with_xbox），最大超时 15000
+[21:52:34.396] [Launch] 开始微软登录步骤 5/6
+[21:52:34.397] [Net] 发起网络请求（GET，https://api.minecraftservices.com/entitlements/mcstore），最大超时 30000
+[21:52:34.658] [Net] 发起网络请求（GET，https://api.minecraftservices.com/entitlements/mcstore），最大超时 30000
+[21:52:35.390] [Launch] 开始微软登录步骤 6/6
+[21:52:35.390] [Net] 发起网络请求（GET，https://api.minecraftservices.com/minecraft/profile），最大超时 30000
+[21:52:35.657] [Net] 发起网络请求（GET，https://api.minecraftservices.com/minecraft/profile），最大超时 30000
+[21:52:36.174] [Launch] 微软登录完成
+[21:52:36.174] [Loader] 加载器 Loader Login Ms 状态改变：Finished
+[21:52:36.186] [Launch] 登录加载已结束
+[21:52:36.186] [Loader] 加载器 登录 状态改变：Finished
+[21:52:37.774] [Control] 按下按钮：启动游戏
+[21:52:37.776] [Loader] 加载器 Loader Launch 状态改变：Loading
+[21:52:37.808] [Launch] 预检测已通过
+[21:52:37.810] [Download] 开始后台检查资源文件索引
+[21:52:37.810] [Loader] 加载器 后台更新资源文件索引 状态改变：Loading
+[21:52:37.812] [Loader] 加载器 后台分析资源文件索引地址 状态改变：Loading
+[21:52:37.813] [Loader] 加载器 登录 状态改变：Waiting
+[21:52:37.813] [Loader] 加载器 Minecraft 启动 状态改变：Loading
+[21:52:37.813] [Loader] 加载器 获取 Java 状态改变：Loading
+[21:52:37.814] [Loader] 加载器 登录 状态改变：Loading
+[21:52:37.814] [Download] 版本 DeceasedCraft - Modern Zombie Apocalypse 对应的资源文件索引为 1.18
+[21:52:37.815] [Loader] 加载器 补全文件 状态改变：Loading
+[21:52:37.815] [Loader] 加载器 下载支持库文件（主加载器） 状态改变：Loading
+[21:52:37.815] [Loader] 加载器 分析缺失支持库文件 状态改变：Loading
+[21:52:37.815] [Launch] 登录加载已开始
+[21:52:37.815] [Loader] 加载器 Loader Login Ms 状态改变：Loading
+[21:52:37.815] [Loader] 加载器 下载资源文件（主加载器） 状态改变：Loading
+[21:52:37.815] [Loader] 加载器 分析资源文件索引地址 状态改变：Loading
+[21:52:37.815] [Launch] 登录方式：正版（WEED1_）
+[21:52:37.815] [Loader] 加载器 后台分析资源文件索引地址 状态改变：Finished
+[21:52:37.815] [Loader] 加载器 Loader Login Ms 状态改变：Finished
+[21:52:37.816] [Taskbar] Minecraft 启动 已加入任务列表
+[21:52:37.816] [Download] 版本 DeceasedCraft - Modern Zombie Apocalypse 对应的资源文件索引为 1.18
+[21:52:37.816] [Loader] 加载器 后台下载资源文件索引 状态改变：Loading
+[21:52:37.826] [Download] 1.18.json 121#：开始，起始点 0，https://piston-meta.mojang.com/v1/packages/d31a2e85ae149dd1b1a7070b22cb8887892fda6c/1.18.json
+[21:52:37.836] [Loader] 加载器 分析资源文件索引地址 状态改变：Finished
+[21:52:37.837] [Loader] 加载器 下载资源文件索引 状态改变：Loading
+[21:52:37.837] [Loader] 加载器 下载资源文件索引 状态改变：Finished
+[21:52:37.837] [Loader] 加载器 分析缺失资源文件 状态改变：Loading
+[21:52:37.841] [Launch] 登录加载已结束
+[21:52:37.841] [Loader] 加载器 登录 状态改变：Finished
+[21:52:37.889] [Minecraft] 获取支持库列表：DeceasedCraft - Modern Zombie Apocalypse
+[21:52:37.936] [Launch] Mojang 推荐使用 Java 17
+[21:52:37.938] [Launch] Java 版本需求：最低 1.17.0.0，最高 999.999.999.999
+[21:52:37.945] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\
+[21:52:37.986] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\.minecraft\
+[21:52:38.001] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\.minecraft\versions\DeceasedCraft - Modern Zombie Apocalypse\
+[21:52:38.009] [System] 执行外部命令并等待返回结果：D:\java\bin\java.exe -version
+[21:52:38.075] [Loader] 加载器 分析缺失支持库文件 状态改变：Finished
+[21:52:38.075] [Loader] 加载器 下载支持库文件 状态改变：Loading
+[21:52:38.075] [Loader] 加载器 下载支持库文件 状态改变：Finished
+[21:52:38.075] [Loader] 加载器 下载支持库文件（主加载器） 状态改变：Finished
+[21:52:38.101] [Download] 1.18.json 121#：文件大小 348724（341 K）
+[21:52:38.208] [Loader] 加载器 分析缺失资源文件 状态改变：Finished
+[21:52:38.208] [Loader] 加载器 下载资源文件 状态改变：Loading
+[21:52:38.209] [Loader] 加载器 下载资源文件 状态改变：Finished
+[21:52:38.209] [Loader] 加载器 下载资源文件（主加载器） 状态改变：Finished
+[21:52:38.209] [Loader] 加载器 补全文件 状态改变：Finished
+[21:52:38.543] [Download] 速度下限已提升到 275 K
+[21:52:38.601] [Download] 1.18.json：已完成，剩余文件 0
+[21:52:38.601] [Loader] 加载器 后台下载资源文件索引 状态改变：Finished
+[21:52:38.601] [Loader] 加载器 后台复制资源文件索引 状态改变：Loading
+[21:52:38.602] [Launch] 后台更新资源文件索引成功：C:\Users\25034\AppData\Local\Temp\PCL\Cache\1.18.json
+[21:52:38.602] [Loader] 加载器 后台复制资源文件索引 状态改变：Finished
+[21:52:38.602] [Loader] 加载器 后台更新资源文件索引 状态改变：Finished
+[21:52:38.635] [Download] 速度下限已提升到 309 K
+[21:52:38.767] [Java] 用户指定的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[21:52:38.768] [Java] 发现用户指定的不兼容 Java：JDK 11 (11.0.26)：D:\java\bin\
+[21:52:38.768] [Java] 目前实际可用的 Java 列表：
+[21:52:38.768] [Java]  - JDK 21 (21.0.3)：C:\Users\25034\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\
+[21:52:38.818] [Control] 普通弹窗：Java 兼容性警告
+你在设置中手动指定了使用 Java 11，但当前至少需要 Java 17。
+如果强制使用该 Java，可能导致游戏崩溃。
+你也可以将 游戏 Java 设置修改为 自动选择合适的 Java。
+
+ - 指定的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[21:52:52.271] [Report] FPS 0, 动画 8, 下载中 0（0 B/s）
+[21:53:06.846] [Control] 按下按钮：让 PCL 自动选择
+[21:53:06.848] [Control] 普通弹框返回：1
+[21:53:06.851] [Java] 排序后的 Java 优先顺序：
+[21:53:06.851] [Java]  - JDK 21 (21.0.3)：C:\Users\25034\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\
+[21:53:06.861] [System] 执行外部命令并等待返回结果：C:\Users\25034\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\java.exe -version
+[21:53:07.527] [Java] 最终选定的 Java：JDK 21 (21.0.3)：C:\Users\25034\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\
+[21:53:07.527] [Launch] 选择的 Java：JDK 21 (21.0.3)：C:\Users\25034\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\
+[21:53:07.527] [Loader] 加载器 获取 Java 状态改变：Finished
+[21:53:07.531] [Loader] 加载器 获取启动参数 状态改变：Loading
+[21:53:07.533] [Launch] 开始获取 Minecraft 启动参数
+[21:53:07.533] [Launch] 获取新版 JVM 参数
+[21:53:07.537] [Launch] 当前剩余内存：6.8G
+[21:53:07.541] [Java] 选定的 Java Wrapper 路径：C:\Users\25034\Desktop\PCL\JavaWrapper.jar
+[21:53:07.541] [System] 获取资源：JavaWrapper
+[21:53:07.543] [Launch] 新版 JVM 参数获取成功：
+[21:53:07.543] [Launch] -XX:+UseG1GC -XX:-UseAdaptiveSizePolicy -XX:-OmitStackTraceInFastThrow -Djdk.lang.Process.allowAmbiguousCommands=true -Dfml.ignoreInvalidMinecraftCertificates=True -Dfml.ignorePatchDiscrepancies=True -Dlog4j2.formatMsgNoLookups=true -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Dos.name=Windows 10 -Dos.version=10.0 -Djava.library.path=${natives_directory} -Dminecraft.launcher.brand=${launcher_name} -Dminecraft.launcher.version=${launcher_version} -cp ${classpath} -Djava.net.preferIPv6Addresses=system -DignoreList=bootstraplauncher,securejarhandler,asm-commons,asm-util,asm-analysis,asm-tree,asm,JarJarFileSystems,client-extra,fmlcore,javafmllanguage,lowcodelanguage,mclanguage,forge-,${version_name}.jar -DmergeModules=jna-5.10.0.jar,jna-platform-5.10.0.jar,java-objc-bridge-1.0.0.jar -DlibraryDirectory=${library_directory} -p ${library_directory}/cpw/mods/bootstraplauncher/1.0.0/bootstraplauncher-1.0.0.jar${classpath_separator}${library_directory}/cpw/mods/securejarhandler/1.0.8/securejarhandler-1.0.8.jar${classpath_separator}${library_directory}/org/ow2/asm/asm-commons/9.5/asm-commons-9.5.jar${classpath_separator}${library_directory}/org/ow2/asm/asm-util/9.5/asm-util-9.5.jar${classpath_separator}${library_directory}/org/ow2/asm/asm-analysis/9.5/asm-analysis-9.5.jar${classpath_separator}${library_directory}/org/ow2/asm/asm-tree/9.5/asm-tree-9.5.jar${classpath_separator}${library_directory}/org/ow2/asm/asm/9.5/asm-9.5.jar${classpath_separator}${library_directory}/net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar --add-modules ALL-MODULE-PATH --add-opens java.base/java.util.jar=cpw.mods.securejarhandler --add-opens java.base/java.lang.invoke=cpw.mods.securejarhandler --add-exports java.base/sun.security.util=cpw.mods.securejarhandler --add-exports jdk.naming.dns/com.sun.jndi.dns=java.naming -Xmn921m -Xmx6144m --add-exports cpw.mods.bootstraplauncher/cpw.mods.bootstraplauncher=ALL-UNNAMED -Doolloo.jlw.tmpdir="C:\Users\25034\Desktop\PCL" -jar "C:\Users\25034\Desktop\PCL\JavaWrapper.jar" cpw.mods.bootstraplauncher.BootstrapLauncher
+[21:53:07.543] [Launch] 获取新版 Game 参数
+[21:53:07.545] [Launch] 新版 Game 参数获取成功
+[21:53:07.547] [Minecraft] 获取支持库列表：DeceasedCraft - Modern Zombie Apocalypse
+[21:53:07.548] [Launch] Minecraft 启动参数：
+[21:53:07.550] [Launch] -XX:+UseG1GC -XX:-UseAdaptiveSizePolicy -XX:-OmitStackTraceInFastThrow -Djdk.lang.Process.allowAmbiguousCommands=true -Dfml.ignoreInvalidMinecraftCertificates=True -Dfml.ignorePatchDiscrepancies=True -Dlog4j2.formatMsgNoLookups=true -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Dos.name="Windows 10" -Dos.version=10.0 -Djava.library.path="C:\Users\25034\Desktop\整合包1\.minecraft\versions\DeceasedCraft - Modern Zombie Apocalypse\DeceasedCraft - Modern Zombie Apocalypse-natives" -Dminecraft.launcher.brand=PCL -Dminecraft.launcher.version=357 -cp "C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\logging\1.0.0\logging-1.0.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\blocklist\1.0.10\blocklist-1.0.10.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\patchy\2.2.10\patchy-2.2.10.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\github\oshi\oshi-core\5.8.5\oshi-core-5.8.5.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\java\dev\jna\jna\5.10.0\jna-5.10.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\java\dev\jna\jna-platform\5.10.0\jna-platform-5.10.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\slf4j\slf4j-api\1.8.0-beta4\slf4j-api-1.8.0-beta4.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-slf4j18-impl\2.17.0\log4j-slf4j18-impl-2.17.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\ibm\icu\icu4j\70.1\icu4j-70.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\javabridge\1.2.24\javabridge-1.2.24.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\io\netty\netty-all\4.1.68.Final\netty-all-4.1.68.Final.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\google\guava\guava\31.0.1-jre\guava-31.0.1-jre.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\commons\commons-lang3\3.12.0\commons-lang3-3.12.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\commons-codec\commons-codec\1.15\commons-codec-1.15.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\brigadier\1.0.18\brigadier-1.0.18.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\datafixerupper\4.1.27\datafixerupper-4.1.27.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\google\code\gson\gson\2.8.9\gson-2.8.9.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\authlib\3.3.39\authlib-3.3.39.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\commons\commons-compress\1.21\commons-compress-1.21.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\httpcomponents\httpcore\4.4.14\httpcore-4.4.14.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\it\unimi\dsi\fastutil\8.5.6\fastutil-8.5.6.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.17.0\log4j-api-2.17.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.17.0\log4j-core-2.17.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl\3.2.2\lwjgl-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.2.2\lwjgl-jemalloc-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.2.2\lwjgl-openal-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.2.2\lwjgl-opengl-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.2.2\lwjgl-glfw-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.2.2\lwjgl-stb-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.2.2\lwjgl-tinyfd-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\text2speech\1.12.4\text2speech-1.12.4.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\cpw\mods\securejarhandler\1.0.8\securejarhandler-1.0.8.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm\9.5\asm-9.5.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm-commons\9.5\asm-commons-9.5.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm-tree\9.5\asm-tree-9.5.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm-util\9.5\asm-util-9.5.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm-analysis\9.5\asm-analysis-9.5.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\accesstransformers\8.0.4\accesstransformers-8.0.4.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\antlr\antlr4-runtime\4.9.1\antlr4-runtime-4.9.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\eventbus\5.0.3\eventbus-5.0.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\forgespi\4.0.15-4.x\forgespi-4.0.15-4.x.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\coremods\5.0.1\coremods-5.0.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\cpw\mods\modlauncher\9.1.3\modlauncher-9.1.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\unsafe\0.2.0\unsafe-0.2.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\electronwill\night-config\core\3.6.4\core-3.6.4.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\electronwill\night-config\toml\3.6.4\toml-3.6.4.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\maven\maven-artifact\3.6.3\maven-artifact-3.6.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\jodah\typetools\0.8.3\typetools-0.8.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecrell\terminalconsoleappender\1.2.0\terminalconsoleappender-1.2.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\jline\jline-reader\3.12.1\jline-reader-3.12.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\jline\jline-terminal\3.12.1\jline-terminal-3.12.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\spongepowered\mixin\0.8.5\mixin-0.8.5.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\openjdk\nashorn\nashorn-core\15.3\nashorn-core-15.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\JarJarSelector\0.3.19\JarJarSelector-0.3.19.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\JarJarMetadata\0.3.19\JarJarMetadata-0.3.19.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\cpw\mods\bootstraplauncher\1.0.0\bootstraplauncher-1.0.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\JarJarFileSystems\0.3.19\JarJarFileSystems-0.3.19.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\fmlloader\1.18.2-40.2.4\fmlloader-1.18.2-40.2.4.jar;C:\Users\25034\Desktop\整合包1\.minecraft\versions\DeceasedCraft - Modern Zombie Apocalypse\DeceasedCraft - Modern Zombie Apocalypse.jar" -Djava.net.preferIPv6Addresses=system -DignoreList=bootstraplauncher,securejarhandler,asm-commons,asm-util,asm-analysis,asm-tree,asm,JarJarFileSystems,client-extra,fmlcore,javafmllanguage,lowcodelanguage,mclanguage,forge-,"DeceasedCraft - Modern Zombie Apocalypse".jar -DmergeModules=jna-5.10.0.jar,jna-platform-5.10.0.jar,java-objc-bridge-1.0.0.jar -DlibraryDirectory="C:\Users\25034\Desktop\整合包1\.minecraft\libraries" -p "C:\Users\25034\Desktop\整合包1\.minecraft\libraries"/cpw/mods/bootstraplauncher/1.0.0/bootstraplauncher-1.0.0.jar;"C:\Users\25034\Desktop\整合包1\.minecraft\libraries"/cpw/mods/securejarhandler/1.0.8/securejarhandler-1.0.8.jar;"C:\Users\25034\Desktop\整合包1\.minecraft\libraries"/org/ow2/asm/asm-commons/9.5/asm-commons-9.5.jar;"C:\Users\25034\Desktop\整合包1\.minecraft\libraries"/org/ow2/asm/asm-util/9.5/asm-util-9.5.jar;"C:\Users\25034\Desktop\整合包1\.minecraft\libraries"/org/ow2/asm/asm-analysis/9.5/asm-analysis-9.5.jar;"C:\Users\25034\Desktop\整合包1\.minecraft\libraries"/org/ow2/asm/asm-tree/9.5/asm-tree-9.5.jar;"C:\Users\25034\Desktop\整合包1\.minecraft\libraries"/org/ow2/asm/asm/9.5/asm-9.5.jar;"C:\Users\25034\Desktop\整合包1\.minecraft\libraries"/net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar --add-modules ALL-MODULE-PATH --add-opens java.base/java.util.jar=cpw.mods.securejarhandler --add-opens java.base/java.lang.invoke=cpw.mods.securejarhandler --add-exports java.base/sun.security.util=cpw.mods.securejarhandler --add-exports jdk.naming.dns/com.sun.jndi.dns=java.naming -Xmn921m -Xmx6144m --add-exports cpw.mods.bootstraplauncher/cpw.mods.bootstraplauncher=ALL-UNNAMED -Doolloo.jlw.tmpdir="C:\Users\25034\Desktop\PCL" -jar "C:\Users\25034\Desktop\PCL\JavaWrapper.jar" cpw.mods.bootstraplauncher.BootstrapLauncher --username WEED1_ --version "DeceasedCraft - Modern Zombie Apocalypse" --gameDir "C:\Users\25034\Desktop\整合包1\.minecraft\versions\DeceasedCraft - Modern Zombie Apocalypse" --assetsDir "C:\Users\25034\Desktop\整合包1\.minecraft\assets" --assetIndex 1.18 --uuid d2b25222006e4e67b13a790e71785ce1 --accessToken eyJra********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************A-Mfw --clientId ${clientid} --xuid ${auth_xuid} --userType msa --versionType PCL --width 875 --height 540 --launchTarget forgeclient --fml.forgeVersion 40.2.4 --fml.mcVersion 1.18.2 --fml.forgeGroup net.minecraftforge --fml.mcpVersion 20220404.173914 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Dfile.encoding=COMPAT 
+[21:53:07.550] [Loader] 加载器 获取启动参数 状态改变：Finished
+[21:53:07.553] [Loader] 加载器 解压文件 状态改变：Loading
+[21:53:07.555] [Launch] 正在解压 Natives 文件
+[21:53:07.562] [Loader] 加载器 解压文件 状态改变：Finished
+[21:53:07.580] [Loader] 加载器 预启动处理 状态改变：Loading
+[21:53:07.588] [System] 无需调整显卡设置：C:\Users\25034\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\javaw.exe
+[21:53:07.588] [System] 无需调整显卡设置：C:\Users\25034\Desktop\Plain Craft Launcher 2.exe
+[21:53:07.595] [Launch] 已更新 launcher_profiles.json
+[21:53:07.596] [Launch] 需要的语言为 zh_cn，当前语言为 zh_cn，无需修改
+[21:53:07.596] [Loader] 加载器 预启动处理 状态改变：Finished
+[21:53:07.610] [Loader] 加载器 执行自定义命令 状态改变：Loading
+[21:53:07.616] [Loader] 加载器 执行自定义命令 状态改变：Finished
+[21:53:07.642] [Loader] 加载器 启动进程 状态改变：Loading
+[21:53:07.904] [Launch] 已启动游戏进程：C:\Users\25034\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\javaw.exe
+[21:53:07.905] [Loader] 加载器 启动进程 状态改变：Finished
+[21:53:07.934] [Loader] 加载器 等待游戏窗口出现 状态改变：Loading
+[21:53:07.936] [Launch] 
+[21:53:07.936] [Launch] ~ 基础参数 ~
+[21:53:07.936] [Launch] PCL 版本：Release 2.10.0 (357)
+[21:53:07.936] [Launch] 游戏版本：1.18.2, Forge 40.2.4（识别为 1.18.2）
+[21:53:07.936] [Launch] 资源版本：1.18
+[21:53:07.936] [Launch] 版本继承：无
+[21:53:07.936] [Launch] 分配的内存：6 GB（6144 MB）
+[21:53:07.936] [Launch] MC 文件夹：C:\Users\25034\Desktop\整合包1\.minecraft\
+[21:53:07.936] [Launch] 版本文件夹：C:\Users\25034\Desktop\整合包1\.minecraft\versions\DeceasedCraft - Modern Zombie Apocalypse\
+[21:53:07.936] [Launch] 版本隔离：True
+[21:53:07.936] [Launch] HMCL 格式：False
+[21:53:07.936] [Launch] Java 信息：JDK 21 (21.0.3)：C:\Users\25034\AppData\Roaming\.minecraft\runtime\java-runtime-delta\bin\
+[21:53:07.937] [Launch] 环境变量：未设置
+[21:53:07.937] [Launch] Natives 文件夹：C:\Users\25034\Desktop\整合包1\.minecraft\versions\DeceasedCraft - Modern Zombie Apocalypse\DeceasedCraft - Modern Zombie Apocalypse-natives
+[21:53:07.937] [Launch] 
+[21:53:07.937] [Launch] ~ 登录参数 ~
+[21:53:07.937] [Launch] 玩家用户名：WEED1_
+[21:53:07.937] [Launch] AccessToken：eyJra********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************A-Mfw
+[21:53:07.937] [Launch] ClientToken：d2b25222006e4e67b13a790e71785ce1
+[21:53:07.937] [Launch] UUID：d2b25222006e4e67b13a790e71785ce1
+[21:53:07.937] [Launch] 登录方式：Microsoft
+[21:53:07.937] [Launch] 
+[21:53:07.938] [Launch] [16924] 开始 Minecraft 日志监控
+[21:53:07.940] [Launch] [全局] 出现运行中的 Minecraft
+[21:53:09.579] [Launch] [16924] 日志 1/5：已出现日志输出
+[21:53:25.006] [Launch] [16924] 日志 2/5：游戏用户已设置
+[21:53:25.713] [Launch] [16924] Minecraft 窗口已加载：DeceasedCraft（3017292）
+[21:53:25.713] [Launch] [16924] 日志 3/5：LWJGL 版本已确认
+[21:53:25.713] [Launch] [16924] Minecraft 加载已完成
+[21:53:25.755] [Loader] 加载器 等待游戏窗口出现 状态改变：Finished
+[21:53:25.755] [Loader] 加载器 结束处理 状态改变：Loading
+[21:53:25.757] [Launch] 开始启动结束处理
+[21:53:25.757] [Launch] 启动器可见性：5
+[21:53:25.757] [Loader] 加载器 结束处理 状态改变：Finished
+[21:53:25.794] [Loader] 加载器 Minecraft 启动 状态改变：Finished
+[21:53:25.803] [Taskbar] Minecraft 启动 已移出任务列表
+[21:53:25.911] [Loader] 加载器 Loader Launch 状态改变：Finished
+[21:53:25.927] [UI] 弹出提示：DeceasedCraft - Modern Zombie Apocalypse 启动成功！
+[21:54:10.111] [Launch] [16924] 日志 4/5：OpenAL 已加载
+[21:54:10.346] [Launch] [16924] 日志 5/5：材质已加载
+[22:05:23.042] [Launch] [16924] Minecraft 已退出，返回值：0
+[22:05:23.043] [Launch] [全局] 已无运行中的 Minecraft
+[22:05:23.280] [Launch] [16924] Minecraft 日志监控已退出
+[22:05:25.766] [Control] 按下按钮：版本选择
+[22:05:25.778] [Control] 切换主要页面：VersionSelect, 0
+[22:05:25.916] [Loader] 加载器 Minecraft Version List 状态改变：Loading
+[22:05:25.916] [Minecraft] 启动按钮：正在加载 Minecraft 版本
+[22:05:25.930] [Setup] 当前选择的 Minecraft 版本：DeceasedCraft - Modern Zombie Apocalypse
+[22:05:25.930] [Minecraft] 选择该文件夹储存的 Minecraft 版本：C:\Users\25034\Desktop\整合包1\.minecraft\versions\DeceasedCraft - Modern Zombie Apocalypse\
+[22:05:26.034] [Minecraft] 有效的 Minecraft 文件夹：官方启动器文件夹 > C:\Users\25034\AppData\Roaming\.minecraft\
+[22:05:26.036] [Minecraft] 有效的 Minecraft 文件夹：整合包1 > C:\Users\25034\Desktop\整合包1\.minecraft\
+[22:05:26.092] [Start] 加载 DLL：Imazen.WebP
+[22:05:26.092] [System] 获取资源：Imazen_WebP
+[22:05:26.092] [System] 获取资源：libwebp64
+[22:05:26.198] [Loader] 加载器 Minecraft Version List 状态改变：Finished
+[22:05:29.396] [Setup] 当前选择的 Minecraft 版本：行至单人宝可梦
+[22:05:29.396] [Control] 切换主要页面：Launch, -1
+[22:05:29.397] [Control] 按下单击列表项：行至单人宝可梦
+[22:05:29.530] [Minecraft] 启动按钮：Minecraft 版本：C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\
+[22:05:30.563] [Control] 按下按钮：启动游戏
+[22:05:30.563] [Loader] 加载器 Loader Launch 状态改变：Loading
+[22:05:30.573] [Launch] 预检测已通过
+[22:05:30.573] [Download] 开始后台检查资源文件索引
+[22:05:30.573] [Loader] 加载器 后台更新资源文件索引 状态改变：Loading
+[22:05:30.573] [Loader] 加载器 后台分析资源文件索引地址 状态改变：Loading
+[22:05:30.573] [Download] 版本 行至单人宝可梦 对应的资源文件索引为 1.16
+[22:05:30.573] [Loader] 加载器 登录 状态改变：Waiting
+[22:05:30.573] [Loader] 加载器 Minecraft 启动 状态改变：Loading
+[22:05:30.573] [Loader] 加载器 获取 Java 状态改变：Loading
+[22:05:30.575] [Loader] 加载器 登录 状态改变：Loading
+[22:05:30.576] [Loader] 加载器 补全文件 状态改变：Loading
+[22:05:30.576] [Loader] 加载器 下载支持库文件（主加载器） 状态改变：Loading
+[22:05:30.576] [Loader] 加载器 分析缺失支持库文件 状态改变：Loading
+[22:05:30.576] [Launch] 登录加载已开始
+[22:05:30.576] [Loader] 加载器 Loader Login Ms 状态改变：Loading
+[22:05:30.576] [Loader] 加载器 下载资源文件（主加载器） 状态改变：Loading
+[22:05:30.576] [Loader] 加载器 分析资源文件索引地址 状态改变：Loading
+[22:05:30.576] [Taskbar] Minecraft 启动 已加入任务列表
+[22:05:30.576] [Download] 版本 行至单人宝可梦 对应的资源文件索引为 1.16
+[22:05:30.576] [Launch] 登录方式：正版（WEED1_）
+[22:05:30.576] [Launch] 开始微软登录步骤 1/6（刷新登录）
+[22:05:30.576] [Net] 发起网络请求（POST，https://login.live.com/oauth20_token.srf），最大超时 30000
+[22:05:30.582] [Loader] 加载器 后台分析资源文件索引地址 状态改变：Finished
+[22:05:30.582] [Loader] 加载器 后台下载资源文件索引 状态改变：Loading
+[22:05:30.588] [Download] 1.16.json 856#：开始，起始点 0，https://piston-meta.mojang.com/v1/packages/f3c4aa96e12951cd2781b3e1c0e8ab82bf719cf2/1.16.json
+[22:05:30.590] [Loader] 加载器 分析资源文件索引地址 状态改变：Finished
+[22:05:30.590] [Loader] 加载器 下载资源文件索引 状态改变：Loading
+[22:05:30.591] [Loader] 加载器 下载资源文件索引 状态改变：Finished
+[22:05:30.591] [Loader] 加载器 分析缺失资源文件 状态改变：Loading
+[22:05:30.631] [Minecraft] 获取支持库列表：行至单人宝可梦
+[22:05:30.649] [Minecraft] 发现重复的支持库：295 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.15.0\log4j-api-2.15.0.jar (2.15.0) 与 223 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.8.1\log4j-api-2.8.1.jar (2.8.1)，已忽略其中之一
+[22:05:30.649] [Minecraft] 发现重复的支持库：1.71 M | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.15.0\log4j-core-2.15.0.jar (2.15.0) 与 1.34 M | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.8.1\log4j-core-2.8.1.jar (2.8.1)，已忽略其中之一
+[22:05:30.649] [Minecraft] 发现重复的支持库：76.3 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar (5.0.4) 与 76.3 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.3\jopt-simple-5.0.3.jar (5.0.3)，已忽略其中之一
+[22:05:30.665] [Launch] Java 版本需求：最低 1.8.0.0，最高 999.999.999.999
+[22:05:30.665] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\
+[22:05:30.700] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\.minecraft\
+[22:05:30.712] [Java] 开始完全遍历查找：C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\
+[22:05:30.716] [Loader] 加载器 分析缺失资源文件 状态改变：Finished
+[22:05:30.717] [Loader] 加载器 下载资源文件 状态改变：Loading
+[22:05:30.717] [Loader] 加载器 下载资源文件 状态改变：Finished
+[22:05:30.717] [Loader] 加载器 下载资源文件（主加载器） 状态改变：Finished
+[22:05:30.722] [System] 执行外部命令并等待返回结果：D:\java\bin\java.exe -version
+[22:05:30.788] [Loader] 加载器 分析缺失支持库文件 状态改变：Finished
+[22:05:30.788] [Loader] 加载器 下载支持库文件 状态改变：Loading
+[22:05:30.789] [Loader] 加载器 下载支持库文件 状态改变：Finished
+[22:05:30.789] [Loader] 加载器 下载支持库文件（主加载器） 状态改变：Finished
+[22:05:30.789] [Loader] 加载器 补全文件 状态改变：Finished
+[22:05:30.789] [Loader] 由于输入条件变更，重启进行中的加载器 登录
+[22:05:30.812] [Download] 1.16.json 856#：文件大小 295227（288 K）
+[22:05:30.835] [Net] 发起网络请求（POST，https://login.live.com/oauth20_token.srf），最大超时 30000
+[22:05:31.156] [Java] 用户指定的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[22:05:31.156] [Java] 使用用户指定的 Java：D:\java\bin\
+[22:05:31.156] [Java] 排序后的 Java 优先顺序：
+[22:05:31.156] [Java]  - JDK 11 (11.0.26)：D:\java\bin\
+[22:05:31.156] [Java] 最终选定的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[22:05:31.156] [Launch] 选择的 Java：JDK 11 (11.0.26)：D:\java\bin\
+[22:05:31.156] [Loader] 加载器 获取 Java 状态改变：Finished
+[22:05:31.157] [Loader] 由于输入条件变更，重启进行中的加载器 登录
+[22:05:31.159] [Launch] 登录加载已开始
+[22:05:31.159] [Launch] 登录方式：正版（WEED1_）
+[22:05:31.159] [Launch] 开始微软登录步骤 1/6（刷新登录）
+[22:05:31.159] [Net] 发起网络请求（POST，https://login.live.com/oauth20_token.srf），最大超时 30000
+[22:05:31.411] [Net] 发起网络请求（POST，https://login.live.com/oauth20_token.srf），最大超时 30000
+[22:05:31.508] [Download] 1.16.json：已完成，剩余文件 0
+[22:05:31.508] [Loader] 加载器 后台下载资源文件索引 状态改变：Finished
+[22:05:31.508] [Loader] 加载器 后台复制资源文件索引 状态改变：Loading
+[22:05:31.518] [Launch] 后台更新资源文件索引成功：C:\Users\25034\AppData\Local\Temp\PCL\Cache\1.16.json
+[22:05:31.518] [Loader] 加载器 后台复制资源文件索引 状态改变：Finished
+[22:05:31.518] [Loader] 加载器 后台更新资源文件索引 状态改变：Finished
+[22:05:32.224] [Launch] 开始微软登录步骤 2/6
+[22:05:32.224] [Net] 发起网络请求（POST，https://user.auth.xboxlive.com/user/authenticate），最大超时 30000
+[22:05:32.487] [Net] 发起网络请求（POST，https://user.auth.xboxlive.com/user/authenticate），最大超时 30000
+[22:05:33.003] [Launch] 开始微软登录步骤 3/6
+[22:05:33.003] [Net] 发起网络请求（POST，https://xsts.auth.xboxlive.com/xsts/authorize），最大超时 30000
+[22:05:33.270] [Net] 发起网络请求（POST，https://xsts.auth.xboxlive.com/xsts/authorize），最大超时 30000
+[22:05:33.771] [Net] 发起网络请求（POST，https://xsts.auth.xboxlive.com/xsts/authorize），最大超时 30000
+[22:05:34.532] [Launch] 开始微软登录步骤 4/6
+[22:05:34.532] [Net] 发起网络请求（POST，https://api.minecraftservices.com/authentication/login_with_xbox），最大超时 15000
+[22:05:35.774] [Launch] 开始微软登录步骤 5/6
+[22:05:35.774] [Net] 发起网络请求（GET，https://api.minecraftservices.com/entitlements/mcstore），最大超时 30000
+[22:05:36.038] [Net] 发起网络请求（GET，https://api.minecraftservices.com/entitlements/mcstore），最大超时 30000
+[22:05:36.803] [Launch] 开始微软登录步骤 6/6
+[22:05:36.803] [Net] 发起网络请求（GET，https://api.minecraftservices.com/minecraft/profile），最大超时 30000
+[22:05:37.066] [Net] 发起网络请求（GET，https://api.minecraftservices.com/minecraft/profile），最大超时 30000
+[22:05:37.583] [Launch] 微软登录完成
+[22:05:37.583] [Loader] 加载器 Loader Login Ms 状态改变：Finished
+[22:05:37.597] [Launch] 登录加载已结束
+[22:05:37.597] [Loader] 加载器 登录 状态改变：Finished
+[22:05:37.601] [Loader] 由于输入条件变更，重启已完成的加载器 登录
+[22:05:37.601] [Loader] 加载器 登录 状态改变：Loading
+[22:05:37.601] [Launch] 登录加载已开始
+[22:05:37.601] [Loader] 加载器 Loader Login Ms 状态改变：Loading
+[22:05:37.602] [Launch] 登录方式：正版（WEED1_）
+[22:05:37.602] [Loader] 加载器 Loader Login Ms 状态改变：Finished
+[22:05:37.613] [Launch] 登录加载已结束
+[22:05:37.613] [Loader] 加载器 登录 状态改变：Finished
+[22:05:37.614] [Loader] 加载器 获取启动参数 状态改变：Loading
+[22:05:37.614] [Launch] 开始获取 Minecraft 启动参数
+[22:05:37.614] [Launch] 获取新版 JVM 参数
+[22:05:37.615] [Launch] 当前剩余内存：7.8G
+[22:05:37.615] [Java] 选定的 Java Wrapper 路径：C:\Users\25034\Desktop\PCL\JavaWrapper.jar
+[22:05:37.615] [System] 获取资源：JavaWrapper
+[22:05:37.616] [Launch] 新版 JVM 参数获取成功：
+[22:05:37.616] [Launch] -XX:+UseG1GC -XX:-UseAdaptiveSizePolicy -XX:-OmitStackTraceInFastThrow -Djdk.lang.Process.allowAmbiguousCommands=true -Dfml.ignoreInvalidMinecraftCertificates=True -Dfml.ignorePatchDiscrepancies=True -Dlog4j2.formatMsgNoLookups=true -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Dos.name=Windows 10 -Dos.version=10.0 -Djava.library.path=${natives_directory} -Dminecraft.launcher.brand=${launcher_name} -Dminecraft.launcher.version=${launcher_version} -cp ${classpath} -XX:+IgnoreUnrecognizedVMOptions --add-exports=java.base/sun.security.util=ALL-UNNAMED --add-exports=jdk.naming.dns/com.sun.jndi.dns=java.naming --add-opens=java.base/java.util.jar=ALL-UNNAMED -Xmn783m -Xmx5222m --add-exports cpw.mods.bootstraplauncher/cpw.mods.bootstraplauncher=ALL-UNNAMED -Doolloo.jlw.tmpdir="C:\Users\25034\Desktop\PCL" -jar "C:\Users\25034\Desktop\PCL\JavaWrapper.jar" cpw.mods.modlauncher.Launcher
+[22:05:37.616] [Launch] 获取新版 Game 参数
+[22:05:37.616] [Launch] 新版 Game 参数获取成功
+[22:05:37.616] [Minecraft] 获取支持库列表：行至单人宝可梦
+[22:05:37.616] [Minecraft] 发现重复的支持库：295 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.15.0\log4j-api-2.15.0.jar (2.15.0) 与 223 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.8.1\log4j-api-2.8.1.jar (2.8.1)，已忽略其中之一
+[22:05:37.616] [Minecraft] 发现重复的支持库：1.71 M | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.15.0\log4j-core-2.15.0.jar (2.15.0) 与 1.34 M | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.8.1\log4j-core-2.8.1.jar (2.8.1)，已忽略其中之一
+[22:05:37.616] [Minecraft] 发现重复的支持库：76.3 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar (5.0.4) 与 76.3 K | C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.3\jopt-simple-5.0.3.jar (5.0.3)，已忽略其中之一
+[22:05:37.617] [Launch] Minecraft 启动参数：
+[22:05:37.618] [Launch] -XX:+UseG1GC -XX:-UseAdaptiveSizePolicy -XX:-OmitStackTraceInFastThrow -Djdk.lang.Process.allowAmbiguousCommands=true -Dfml.ignoreInvalidMinecraftCertificates=True -Dfml.ignorePatchDiscrepancies=True -Dlog4j2.formatMsgNoLookups=true -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Dos.name="Windows 10" -Dos.version=10.0 -Djava.library.path="C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\行至单人宝可梦-natives" -Dminecraft.launcher.brand=PCL -Dminecraft.launcher.version=357 -cp "C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\patchy\1.3.9\patchy-1.3.9.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\oshi-project\oshi-core\1.1\oshi-core-1.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\java\dev\jna\jna\4.4.0\jna-4.4.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\java\dev\jna\platform\3.4.0\platform-3.4.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\ibm\icu\icu4j\66.1\icu4j-66.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\javabridge\1.0.22\javabridge-1.0.22.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\io\netty\netty-all\4.1.25.Final\netty-all-4.1.25.Final.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\google\guava\guava\21.0\guava-21.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\commons\commons-lang3\3.5\commons-lang3-3.5.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\commons-io\commons-io\2.5\commons-io-2.5.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\commons-codec\commons-codec\1.10\commons-codec-1.10.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\java\jinput\jinput\2.0.5\jinput-2.0.5.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\java\jutils\jutils\1.0.0\jutils-1.0.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\brigadier\1.0.17\brigadier-1.0.17.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\datafixerupper\4.0.26\datafixerupper-4.0.26.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\google\code\gson\gson\2.8.0\gson-2.8.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\authlib\2.1.28\authlib-2.1.28.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\commons\commons-compress\1.8.1\commons-compress-1.8.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\httpcomponents\httpclient\4.3.3\httpclient-4.3.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\commons-logging\commons-logging\1.1.3\commons-logging-1.1.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\httpcomponents\httpcore\4.3.2\httpcore-4.3.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\it\unimi\dsi\fastutil\8.2.1\fastutil-8.2.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.15.0\log4j-api-2.15.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.15.0\log4j-core-2.15.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl\3.2.2\lwjgl-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.2.2\lwjgl-jemalloc-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.2.2\lwjgl-openal-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.2.2\lwjgl-opengl-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.2.2\lwjgl-glfw-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.2.2\lwjgl-stb-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.2.2\lwjgl-tinyfd-3.2.2.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\mojang\text2speech\1.11.3\text2speech-1.11.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\forge\1.16.5-36.2.34\forge-1.16.5-36.2.34.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm\9.1\asm-9.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm-commons\9.1\asm-commons-9.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm-tree\9.1\asm-tree-9.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm-util\9.1\asm-util-9.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\ow2\asm\asm-analysis\9.1\asm-analysis-9.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\cpw\mods\modlauncher\8.1.3\modlauncher-8.1.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\cpw\mods\grossjava9hacks\1.3.3\grossjava9hacks-1.3.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\accesstransformers\3.0.1\accesstransformers-3.0.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\antlr\antlr4-runtime\4.9.1\antlr4-runtime-4.9.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\eventbus\4.0.0\eventbus-4.0.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\forgespi\3.2.0\forgespi-3.2.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\coremods\4.0.6\coremods-4.0.6.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\unsafe\0.2.0\unsafe-0.2.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\electronwill\night-config\core\3.6.3\core-3.6.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\com\electronwill\night-config\toml\3.6.3\toml-3.6.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\jline\jline\3.12.1\jline-3.12.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\maven\maven-artifact\3.6.3\maven-artifact-3.6.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\jodah\typetools\0.8.3\typetools-0.8.3.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\apache\logging\log4j\log4j-slf4j18-impl\2.15.0\log4j-slf4j18-impl-2.15.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecrell\terminalconsoleappender\1.2.0\terminalconsoleappender-1.2.0.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\org\spongepowered\mixin\0.8.4\mixin-0.8.4.jar;C:\Users\25034\Desktop\整合包1\.minecraft\libraries\net\minecraftforge\nashorn-core-compat\15.1.1.1\nashorn-core-compat-15.1.1.1.jar;C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\行至单人宝可梦.jar" -XX:+IgnoreUnrecognizedVMOptions --add-exports=java.base/sun.security.util=ALL-UNNAMED --add-exports=jdk.naming.dns/com.sun.jndi.dns=java.naming --add-opens=java.base/java.util.jar=ALL-UNNAMED -Xmn783m -Xmx5222m --add-exports cpw.mods.bootstraplauncher/cpw.mods.bootstraplauncher=ALL-UNNAMED -Doolloo.jlw.tmpdir="C:\Users\25034\Desktop\PCL" -jar "C:\Users\25034\Desktop\PCL\JavaWrapper.jar" cpw.mods.modlauncher.Launcher --username WEED1_ --version 行至单人宝可梦 --gameDir "C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦" --assetsDir "C:\Users\25034\Desktop\整合包1\.minecraft\assets" --assetIndex 1.16 --uuid d2b25222006e4e67b13a790e71785ce1 --accessToken eyJra********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************qmlsA --userType msa --versionType PCL --width 875 --height 540 --launchTarget fmlclient --fml.forgeVersion 36.2.34 --fml.mcVersion 1.16.5 --fml.forgeGroup net.minecraftforge --fml.mcpVersion 20210115.111550 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 
+[22:05:37.618] [Loader] 加载器 获取启动参数 状态改变：Finished
+[22:05:37.623] [Loader] 加载器 解压文件 状态改变：Loading
+[22:05:37.624] [Launch] 正在解压 Natives 文件
+[22:05:37.628] [Loader] 加载器 解压文件 状态改变：Finished
+[22:05:37.647] [Loader] 加载器 预启动处理 状态改变：Loading
+[22:05:37.647] [System] 无需调整显卡设置：D:\java\bin\javaw.exe
+[22:05:37.648] [System] 无需调整显卡设置：C:\Users\25034\Desktop\Plain Craft Launcher 2.exe
+[22:05:37.652] [Launch] 已更新 launcher_profiles.json
+[22:05:37.653] [Launch] 需要的语言为 zh_cn，当前语言为 zh_cn，无需修改
+[22:05:37.653] [Loader] 加载器 预启动处理 状态改变：Finished
+[22:05:37.670] [Loader] 加载器 执行自定义命令 状态改变：Loading
+[22:05:37.673] [Loader] 加载器 执行自定义命令 状态改变：Finished
+[22:05:37.694] [Loader] 加载器 启动进程 状态改变：Loading
+[22:05:38.067] [Launch] 已启动游戏进程：D:\java\bin\javaw.exe
+[22:05:38.067] [Loader] 加载器 启动进程 状态改变：Finished
+[22:05:38.068] [Loader] 加载器 等待游戏窗口出现 状态改变：Loading
+[22:05:38.068] [Launch] 
+[22:05:38.068] [Launch] ~ 基础参数 ~
+[22:05:38.068] [Launch] PCL 版本：Release 2.10.0 (357)
+[22:05:38.068] [Launch] 游戏版本：1.16.5, Forge 36.2.34（识别为 1.16.5）
+[22:05:38.068] [Launch] 资源版本：1.16
+[22:05:38.068] [Launch] 版本继承：无
+[22:05:38.071] [Launch] 分配的内存：5.1 GB（5222 MB）
+[22:05:38.071] [Launch] MC 文件夹：C:\Users\25034\Desktop\整合包1\.minecraft\
+[22:05:38.071] [Launch] 版本文件夹：C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\
+[22:05:38.071] [Launch] 版本隔离：True
+[22:05:38.071] [Launch] HMCL 格式：False
+[22:05:38.071] [Launch] Java 信息：JDK 11 (11.0.26)：D:\java\bin\
+[22:05:38.071] [Launch] 环境变量：未设置
+[22:05:38.071] [Launch] Natives 文件夹：C:\Users\25034\Desktop\整合包1\.minecraft\versions\行至单人宝可梦\行至单人宝可梦-natives
+[22:05:38.071] [Launch] 
+[22:05:38.071] [Launch] ~ 登录参数 ~
+[22:05:38.071] [Launch] 玩家用户名：WEED1_
+[22:05:38.071] [Launch] AccessToken：eyJra********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************qmlsA
+[22:05:38.071] [Launch] ClientToken：d2b25222006e4e67b13a790e71785ce1
+[22:05:38.072] [Launch] UUID：d2b25222006e4e67b13a790e71785ce1
+[22:05:38.072] [Launch] 登录方式：Microsoft
+[22:05:38.072] [Launch] 
+[22:05:38.072] [Launch] [21876] 开始 Minecraft 日志监控
+[22:05:38.072] [Launch] [全局] 出现运行中的 Minecraft
+[22:05:38.302] [Launch] [21876] 日志 1/5：已出现日志输出
+[22:05:39.476] [Launch] [21876] FML 窗口已加载：FML early loading progress（133978）
+[22:05:39.476] [Launch] [21876] Minecraft 加载已完成
+[22:05:39.489] [Loader] 加载器 等待游戏窗口出现 状态改变：Finished
+[22:05:39.505] [Loader] 加载器 结束处理 状态改变：Loading
+[22:05:39.505] [Launch] 开始启动结束处理
+[22:05:39.505] [Launch] 启动器可见性：5
+[22:05:39.506] [Loader] 加载器 结束处理 状态改变：Finished
+[22:05:39.536] [Loader] 加载器 Minecraft 启动 状态改变：Finished
+[22:05:39.567] [Taskbar] Minecraft 启动 已移出任务列表
+[22:05:39.676] [Loader] 加载器 Loader Launch 状态改变：Finished
+[22:05:39.691] [UI] 弹出提示：行至单人宝可梦 启动成功！
+[22:05:52.850] [Launch] [21876] 日志 2/5：游戏用户已设置
+[22:05:53.088] [Launch] [21876] Minecraft 窗口已加载：Minecraft* 1.16.5（133978）
+[22:05:53.088] [Launch] [21876] 日志 3/5：LWJGL 版本已确认
+[22:06:07.121] [Launch] [21876] 日志 4/5：OpenAL 已加载
+[22:06:07.355] [Launch] [21876] 日志 5/5：材质已加载
+[00:24:56.969] [Launch] [21876] Minecraft 已退出，返回值：0
+[00:24:56.969] [Launch] [全局] 已无运行中的 Minecraft
+[00:24:57.202] [Launch] [21876] Minecraft 日志监控已退出
+[00:24:57.799] [Control] 按下图标按钮：BtnTitleClose
+[00:24:57.802] [System] 收到关闭指令
+[00:24:58.029] [System] 程序已退出，返回值：Success
